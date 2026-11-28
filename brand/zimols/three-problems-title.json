@@ -1,0 +1,11 @@
+{
+  "name": "three-problems-title",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "title",
+      "headline": "3 izplatītas problēmas",
+      "headlineSize": 110
+    }
+  ]
+}

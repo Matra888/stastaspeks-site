@@ -120,6 +120,9 @@ function slide(s) {
         ${s.rows.map(r => `<div style="margin-top:64px"><div style="font-size:46px;line-height:1.25;color:#F5F5F7;font-weight:400">${r[0]}</div><div style="margin-top:14px;font-size:46px;line-height:1.25;color:#F5B800;font-weight:700">→ ${r[1]}</div></div>`).join('')}
       </div></div>`;
   }
+  if (s.type === 'title') {
+    return `<div class="s" style="background:#1D1D1F;color:#F5F5F7"><div style="position:absolute;left:110px;right:110px;top:50%;transform:translateY(-50%)"><div class="display" style="font-size:${s.headlineSize || 110}px;line-height:1.06;color:#F5F5F7">${s.headline}</div></div></div>`;
+  }
   if (s.type === 'question' && s.midLayout) {
     return `<div class="s bg-${s.bg || 'paper'}">
       <div style="position:absolute;left:110px;right:110px;top:50%;transform:translateY(-50%);text-align:center">
