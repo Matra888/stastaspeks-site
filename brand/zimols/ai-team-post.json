@@ -1,0 +1,29 @@
+{
+  "name": "ai-team-post",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "title",
+      "headline": "Diemžēl viss nav tik vienkārši.",
+      "headlineSize": 96
+    },
+    {
+      "type": "features",
+      "bg": "paper",
+      "headline": "Daudzus darbus var uzticēt MI.",
+      "headlineSize": 84,
+      "sub": "Bet ne visus bez cilvēka",
+      "items": [
+        "Lai iemācītu MI tieši tavam uzņēmumam, vajadzīgs zinošs profesionālis"
+      ]
+    },
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Vai tava komanda jau māk strādāt ar MI?",
+      "sub": "Komentē zem posta."
+    }
+  ]
+}
