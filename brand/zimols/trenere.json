@@ -1,0 +1,31 @@
+{
+  "name": "trenere",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "title",
+      "headline": "Vairums komandu nevajag vairāk satura.",
+      "headlineSize": 90
+    },
+    {
+      "type": "features",
+      "bg": "paper",
+      "headline": "Viņiem vajag sistēmu.",
+      "headlineSize": 96,
+      "sub": "MI trenere mārketingam",
+      "items": [
+        "Atkārtojams satura process ar MI",
+        "Satura kalendārs un kampaņu plāns",
+        "Komandas apmācība, lai MI lietotu droši"
+      ]
+    },
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Ja tavā komandā MI jau tiek lietots, bet rezultāti ir nejauši,",
+      "sub": "<span class=\"hl\">Komentē „SISTĒMA“</span>"
+    }
+  ]
+}
