@@ -3,12 +3,14 @@
   "format": "ig_carousel",
   "slides": [
     {
-      "type": "question",
-      "bg": "paper",
-      "plain": true,
-      "headlineSize": 110,
-      "headline": "Kamēr tu pārbaudi 1 postu, citi publicē 10.",
-      "sub": "<span class=\"hl\">Claude dizaina sistēma</span> to atrisina vienā reizē."
+      "type": "cover",
+      "photo": "assets/p12.jpg",
+      "headline": [
+        "Kamēr tu pārbaudi 1 postu,",
+        "citi publicē 10."
+      ],
+      "headlineSize": 80,
+      "sub": "Claude dizaina sistēma to atrisina vienā reizē."
     }
   ]
 }
