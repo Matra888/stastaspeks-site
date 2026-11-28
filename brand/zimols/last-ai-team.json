@@ -1,0 +1,14 @@
+{
+  "name": "last-slide",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Vai tava komanda jau māk strādāt ar MI?",
+      "sub": "Komentē zem posta."
+    }
+  ]
+}
