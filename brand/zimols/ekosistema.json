@@ -1,0 +1,15 @@
+{
+  "name": "ekosistema",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/p10.jpg",
+      "headline": [
+        "Ar Meta reklāmu",
+        "vien nepietiek."
+      ],
+      "sub": "Tev ir jāuzbūvē pārdošanas ekosistēma."
+    }
+  ]
+}
