@@ -1,0 +1,14 @@
+{
+  "name": "claude-design-fomo",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 110,
+      "headline": "Kamēr tu pārbaudi, kā izskatās posts, citi jau publicē.",
+      "sub": "<span class=\"hl\">Claude dizaina sistēma</span> to atrisina vienā reizē."
+    }
+  ]
+}
