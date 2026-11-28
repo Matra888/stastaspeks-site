@@ -1,0 +1,24 @@
+{
+  "name": "three-problems",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "rows",
+      "headline": "3 izplatītas problēmas",
+      "rows": [
+        [
+          "Reklāma nepiesaista",
+          "Testē organiski, tad tērē naudu"
+        ],
+        [
+          "Auditorija nepērk",
+          "Vāc e-pastus un sūti atkārtoti"
+        ],
+        [
+          "Remārketings nestrādā",
+          "Pārbaudi pikseli, veido atkārtotu reklāmu"
+        ]
+      ]
+    }
+  ]
+}
