@@ -1,0 +1,14 @@
+{
+  "name": "design-system-save-time",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Bez savas sistēmas tu varbūt palaid garām iespēju ietaupīt laiku.",
+      "sub": "<span class=\"hl\">Ietaupi laiku ar MI dizaina sistēmu</span>"
+    }
+  ]
+}
