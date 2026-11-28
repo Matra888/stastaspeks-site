@@ -1,0 +1,24 @@
+{
+  "name": "problems-dark",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "dark",
+      "headline": "Reklāma vizuāli nepiesaista. Nauda tiek dedzināta.",
+      "accent": "Testē reklāmas vispirms kā organiskus postus.",
+      "body": "Tērē naudu tikai uz tām, kas jau darbojas."
+    },
+    {
+      "type": "dark",
+      "headline": "Auditorija ieiet mājas lapā, bet nepērk.",
+      "accent": "Pārbaudi savu mājas lapu.",
+      "body": "Vāc e-pastus, lai atkārtoti nosūtītu piedāvājumu."
+    },
+    {
+      "type": "dark",
+      "headline": "Remārketings nedarbojas.",
+      "accent": "Pārbaudi, vai pikselis strādā.",
+      "body": "Izveido atkārtotu reklāmu ieinteresētajiem."
+    }
+  ]
+}
