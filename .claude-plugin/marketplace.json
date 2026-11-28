@@ -1,0 +1,7 @@
+{
+  "name": "stastaspeks",
+  "owner": { "name": "Stasta Speks" },
+  "plugins": [
+    { "name": "zimols-content", "source": "./plugins/zimols-content", "description": "Carousel categories and shared visual system for Stasta Speks content." }
+  ]
+}
