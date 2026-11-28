@@ -1,0 +1,24 @@
+{
+  "name": "agent-tasks-v3",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "rows",
+      "headline": "Ko aģenti var izdarīt",
+      "rows": [
+        [
+          "Simulē pārdošanu un atrod profilus",
+          "Tādus, kas visticamāk pirks tavu produktu"
+        ],
+        [
+          "Pārskata mājaslapu kā klients",
+          "Atrod vietu, kur vidēji cilvēki pamet lapu"
+        ],
+        [
+          "Sastāda satura kalendāru un kampaņas",
+          "Plāno publikācijas un reklāmas pēc tava mērķa"
+        ]
+      ]
+    }
+  ]
+}
