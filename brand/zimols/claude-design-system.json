@@ -1,0 +1,34 @@
+{
+  "name": "claude-design-system",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 84,
+      "headline": "Ja tev ir produkts vai pakalpojums, bet nav MI dizaina sistēmas, tas tev būs noderīgi.",
+      "sub": "<span class=\"hl\">Claude dizaina sistēma</span>"
+    },
+    {
+      "type": "features",
+      "bg": "paper",
+      "headline": "Viena sistēma visiem postiem",
+      "headlineSize": 84,
+      "sub": "Ko es fiksēju vienu reizi",
+      "items": [
+        "Krāsas, fonti un teksta līmeņi",
+        "Drošās zonas katram formātam",
+        "Valoda un tonis, kas atbilst tavam zīmolam"
+      ]
+    },
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Tad katrs jaunais posts ir ātrāks un izskatās kā pārējie.",
+      "sub": "<span class=\"hl\">Komentē, ja vēlies, lai parādu, kā to sākt</span>"
+    }
+  ]
+}
