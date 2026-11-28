@@ -105,6 +105,14 @@ function slide(s) {
       <div class="feat" style="margin-top:30px;gap:16px">${s.items.map(i => `<div class="card" style="padding:18px 28px"><div class="chk" style="width:50px;height:50px;font-size:26px;background:#1D1D1F">✓</div><div class="lbl" style="font-size:34px">${i}</div></div>`).join('')}</div>
       </div></div>`;
   }
+  if (s.type === 'dark') {
+    return `<div class="s" style="background:#1D1D1F;color:#F5F5F7">
+      <div style="position:absolute;left:110px;right:110px;top:260px">
+        <div class="display" style="font-size:96px;line-height:1.06;color:#F5F5F7">${s.headline}</div>
+        <div style="margin-top:80px;font-size:50px;line-height:1.3;font-weight:700;color:#F5B800">${s.accent}</div>
+        <div style="margin-top:28px;font-size:42px;line-height:1.3;color:#F5F5F7;opacity:0.9">${s.body}</div>
+      </div></div>`;
+  }
   if (s.type === 'question' && s.midLayout) {
     return `<div class="s bg-${s.bg || 'paper'}">
       <div style="position:absolute;left:110px;right:110px;top:50%;transform:translateY(-50%);text-align:center">

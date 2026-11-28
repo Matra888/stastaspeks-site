@@ -1,0 +1,12 @@
+{
+  "name": "sample-dark",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "dark",
+      "headline": "Reklāma vizuāli nepiesaista. Nauda tiek dedzināta.",
+      "accent": "Testē reklāmas vispirms kā organiskus postus.",
+      "body": "Tērē naudu tikai uz tām, kas jau darbojas."
+    }
+  ]
+}
