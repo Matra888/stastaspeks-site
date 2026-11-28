@@ -6,7 +6,8 @@
       "type": "cover",
       "photo": "assets/p12.jpg",
       "headline": [
-        "Kamēr tu pārbaudi 1 postu, citi publicē 10."
+        "Kamēr tu pārbaudi 1 postu,",
+        "citi jau publicē 10."
       ],
       "headlineSize": 80,
       "sub": "Claude MI dizaina sistēma ir risinājums."
