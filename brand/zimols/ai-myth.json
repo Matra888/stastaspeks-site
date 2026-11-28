@@ -1,0 +1,25 @@
+{
+  "name": "ai-myth",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/p11.jpg",
+      "headline": [
+        "Ja man ir AI,",
+        "tad mārketinga komanda",
+        "ir lieka."
+      ],
+      "headlineSize": 84,
+      "sub": "Aģenti var paveikt visu."
+    },
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Vai tas ir tiesa?",
+      "sub": "Aģenti paveic uzdevumus. Bet, lai tos iemācītu tieši tavam uzņēmumam, vajag zinošu cilvēku."
+    }
+  ]
+}
