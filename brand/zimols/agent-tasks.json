@@ -1,0 +1,24 @@
+{
+  "name": "agent-tasks",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "rows",
+      "headline": "Ko aģenti var izdarīt, ko daudzi neievēro",
+      "rows": [
+        [
+          "Pārbauda katru ierakstu pret zīmola balsi",
+          "Pirms publicēšanas atzīmē atkāpes no tava stila"
+        ],
+        [
+          "Pārskata mājas lapu kā klients",
+          "Atrod kļūdainas saites, trūkstošus aprakstus un lēnas lapas"
+        ],
+        [
+          "Lasa konkurentu saturu nedēļā",
+          "Sagatavo kopsavilkumu ar to, kas strādā un kas nē"
+        ]
+      ]
+    }
+  ]
+}
