@@ -1,0 +1,14 @@
+{
+  "name": "cold-audience",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Auksta auditorija reti pērk uzreiz.",
+      "sub": "Vispirms atpazīstamība, tad uzticība, tad pārdošana."
+    }
+  ]
+}
