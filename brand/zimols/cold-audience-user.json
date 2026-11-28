@@ -1,0 +1,14 @@
+{
+  "name": "cold-audience-user",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
+      "headline": "Auksta auditorija reti kad pērk.",
+      "sub": "Pārliecinies, ka tev ir aktīvas arī atpazīstamības kampaņas, ne tikai reklāmas ar atlaidēm."
+    }
+  ]
+}
