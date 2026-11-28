@@ -18,12 +18,15 @@ const clamp=x=>Math.max(0,Math.min(1,x)); const ease=x=>1-Math.pow(1-x,3);
 function draw(t){
   ctx.fillStyle=PAPER; ctx.fillRect(0,0,W,H);
   ctx.textAlign='left'; ctx.textBaseline='alphabetic';
-  let y=470;
+  let y=420;
   L.forEach((ln,i)=>{
     const a=ease(clamp((t-ln.s)/0.6)); if(a<=0) return;
     ctx.save(); ctx.globalAlpha=a; ctx.translate(0,(1-a)*24);
-    ctx.fillStyle=ln.c; ctx.font='bold 70px '+F; ctx.fillText(ln.t,110,y);
-    ctx.restore(); y+=110;
+    ctx.fillStyle=ln.c; ctx.font='bold 62px '+F;
+    const words=ln.t.split(' '); let line='', yy=y;
+    for(const w of words){ const test=line?line+' '+w:w; if(ctx.measureText(test).width>860 && line){ ctx.fillText(line,110,yy); line=w; yy+=76; } else line=test; }
+    ctx.fillText(line,110,yy);
+    ctx.restore(); y=yy+110;
   });
   // green accent bar grows under the last sentence
   const bar=ease(clamp((t-11.2)/0.6));
