@@ -8,12 +8,12 @@
       "headlineSize": 96,
       "logos": [
         {
-          "src": "assets/logo-instagram.png",
-          "h": 150
+          "src": "assets/logo-instagram-clean.png",
+          "h": 170
         },
         {
-          "src": "assets/logo-claude-clean.png",
-          "h": 110
+          "src": "assets/logo-claude-white.png",
+          "h": 170
         }
       ]
     },
