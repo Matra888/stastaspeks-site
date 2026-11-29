@@ -9,26 +9,26 @@
     },
     {
       "type": "rows",
-      "headline": "3 lietas, ko Claude var darīt tavā kontā",
+      "headline": "Ko Claude var izdarīt tavā Instagram kontā",
       "rows": [
         [
-          "1. Rādītāji reāllaikā",
-          "Redzi, kurš saturs nes sekotājus un saglabājumus"
+          "1. Redzi, kas strādā",
+          "Kurš reels atnesa visvairāk sekotāju šomēnes"
         ],
         [
-          "2. Tava iesūtne",
-          "Atbild uz ziņām, lai sarunas nedzistu"
+          "2. Neatstāj klientus bez atbildes",
+          "Atbild uz ziņām, lai sarunas nenovīstu"
         ],
         [
-          "3. Publicē, kamēr guli",
-          "Ņem saturu no Google Drive un ieplāno ar tekstu"
+          "3. Ieplāno, kamēr guli",
+          "Ņem saturu no Google Drive un ieplāno publikācijas"
         ]
       ]
     },
     {
       "type": "dark",
-      "headline": "Kuru no trim sāktu pirmo?",
-      "accent": "Komentē 1, 2 vai 3.",
+      "headline": "Kamēr citi to jau izmanto, tu vēl ..",
+      "accent": "Kuru no trim sāktu pirmo? Komentē 1, 2 vai 3.",
       "body": ""
     }
   ]
