@@ -1,0 +1,35 @@
+{
+  "name": "instagram-claude",
+  "format": "ig_carousel",
+  "slides": [
+    {
+      "type": "title",
+      "headline": "Instagram tagad var savienot ar Claude!",
+      "headlineSize": 96
+    },
+    {
+      "type": "rows",
+      "headline": "3 lietas, ko Claude var darīt tavā kontā",
+      "rows": [
+        [
+          "1. Rādītāji reāllaikā",
+          "Redzi, kurš saturs nes sekotājus un saglabājumus"
+        ],
+        [
+          "2. Tava iesūtne",
+          "Atbild uz ziņām, lai sarunas nedzistu"
+        ],
+        [
+          "3. Publicē, kamēr guli",
+          "Ņem saturu no Google Drive un ieplāno ar tekstu"
+        ]
+      ]
+    },
+    {
+      "type": "dark",
+      "headline": "Kuru no trim sāktu pirmo?",
+      "accent": "Komentē 1, 2 vai 3.",
+      "body": ""
+    }
+  ]
+}
