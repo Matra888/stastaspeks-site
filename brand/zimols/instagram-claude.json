@@ -5,7 +5,17 @@
     {
       "type": "title",
       "headline": "Instagram tagad var savienot ar Claude!",
-      "headlineSize": 96
+      "headlineSize": 96,
+      "logos": [
+        {
+          "src": "assets/logo-instagram.png",
+          "h": 150
+        },
+        {
+          "src": "assets/logo-claude-clean.png",
+          "h": 110
+        }
+      ]
     },
     {
       "type": "rows",

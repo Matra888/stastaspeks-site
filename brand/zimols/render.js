@@ -121,7 +121,8 @@ function slide(s) {
       </div></div>`;
   }
   if (s.type === 'title') {
-    return `<div class="s" style="background:#1D1D1F;color:#F5F5F7"><div style="position:absolute;left:110px;right:110px;top:50%;transform:translateY(-50%)"><div class="display" style="font-size:${s.headlineSize || 110}px;line-height:1.06;color:#F5F5F7">${s.headline}</div></div></div>`;
+    const logos = (s.logos||[]).map(l => `<img src="data:image/png;base64,${b64(l.src)}" style="height:${l.h||120}px;width:auto;object-fit:contain">`).join(`<span style="font-size:80px;color:#F5F5F7;margin:0 30px;font-weight:300">+</span>`);
+    return `<div class="s" style="background:#1D1D1F;color:#F5F5F7"><div style="position:absolute;left:110px;right:110px;top:50%;transform:translateY(-50%)">${logos ? `<div style="display:flex;align-items:center;justify-content:center;margin-bottom:70px">${logos}</div>` : ''}<div class="display" style="font-size:${s.headlineSize || 110}px;line-height:1.06;color:#F5F5F7">${s.headline}</div></div></div>`;
   }
   if (s.type === 'question' && s.midLayout) {
     return `<div class="s bg-${s.bg || 'paper'}">
