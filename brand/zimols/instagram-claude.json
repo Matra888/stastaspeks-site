@@ -9,19 +9,19 @@
     },
     {
       "type": "rows",
-      "headline": "Ko Claude var izdarīt tavā Instagram kontā",
+      "headline": "Ko Claude dara tavā kontā",
       "rows": [
         [
-          "1. Redzi, kas strādā",
-          "Kurš reels atnesa visvairāk sekotāju šomēnes"
+          "1. Analizē",
+          "Redzi, kurš saturs strādā"
         ],
         [
-          "2. Neatstāj klientus bez atbildes",
+          "2. Atbild DM",
           "Atbild uz ziņām, lai sarunas nenovīstu"
         ],
         [
-          "3. Ieplāno, kamēr guli",
-          "Ņem saturu no Google Drive un ieplāno publikācijas"
+          "3. Publicē, kamēr guli",
+          "Ieplāno saturu, lai tas iet ārā arī naktī"
         ]
       ]
     },
