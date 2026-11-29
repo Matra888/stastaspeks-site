@@ -36,10 +36,12 @@
       ]
     },
     {
-      "type": "dark",
+      "type": "question",
+      "bg": "paper",
+      "plain": true,
+      "headlineSize": 96,
       "headline": "Es ilgi gaidīju šo savienojumu. Vai tu arī?",
-      "accent": "Komentē JĀ.",
-      "body": ""
+      "sub": ""
     }
   ]
 }
