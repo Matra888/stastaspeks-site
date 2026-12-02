@@ -6,6 +6,8 @@
 <title>AI in Marketing 2026: Data on What Works, What Doesn't</title>
 <meta name="description" content="AI in marketing is near-universal, but results are not. 2026 data from McKinsey, HubSpot, Nielsen and Ahrefs on what pays off and what to do next.">
 <link rel="canonical" href="https://stastaspeks.com/blog/ai-in-marketing-2026/">
+<link rel="alternate" hreflang="en" href="https://stastaspeks.com/blog/ai-in-marketing-2026/">
+<link rel="alternate" hreflang="lv" href="https://stastaspeks.com/blog/ai-in-marketing-2026-lv/">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -34,72 +36,74 @@
 </script>
 <style>
 :root{
-  --bg:#F6EEE1; --card:#FBF6EC; --ink:#211C17; --muted:#65594C; --line:#E2D4BF;
-  --accent:#A8431F; --lime:#B2DE59; --sand:#EADBC4;
+  --bg:#FFFFFF; --card:#F5F5F7; --ink:#111111; --muted:#333333; --line:#D2D2D7;
+  --accent:#111111; --brand:#2440E6; --lime:#DCE3FF; --sand:#F5F5F7;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 'Poppins',system-ui,sans-serif}
-a{color:var(--accent);text-underline-offset:3px}
-a:hover{color:var(--ink)}
+a{color:#111111;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:var(--brand)}
 .top{max-width:1040px;margin:0 auto;padding:28px 24px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.crumbs{font-size:13px;color:var(--muted)}
-.crumbs a{color:var(--muted)}
+.crumbs{font-size:13px;color:#111111}
+.crumbs a{color:#111111}
 .logo-slot{width:120px;height:40px;/* insert transparent logo as <img> here */}
 .wrap{max-width:720px;margin:0 auto;padding:0 24px}
 header.hero{padding:40px 0 8px}
 .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:4px 12px;border-radius:99px}
 h1{font:700 clamp(34px,6vw,54px)/1.08 'Source Serif 4',Georgia,serif;margin:18px 0 18px;letter-spacing:-.02em}
-.dek{font:400 21px/1.5 'Source Serif 4',Georgia,serif;color:var(--muted);margin:0 0 22px}
-.byline{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dek{font:400 21px/1.5 'Source Serif 4',Georgia,serif;color:#111111;margin:0 0 22px}
+.byline{font-size:14px;color:#111111;display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .byline b{color:var(--ink);font-weight:600}
 h2{font:700 clamp(27px,4vw,34px)/1.2 'Source Serif 4',Georgia,serif;margin:56px 0 14px;letter-spacing:-.01em}
-h2 .n{color:var(--accent);margin-right:8px}
-h3{font:600 14px/1.4 'Poppins',sans-serif;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin:26px 0 6px}
+h2 .n{color:var(--brand);margin-right:8px}
+h3{font:600 14px/1.4 'Poppins',sans-serif;text-transform:uppercase;letter-spacing:.09em;color:#111111;margin:26px 0 6px}
 p{margin:0 0 16px}
-.tldr{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:14px;padding:22px 26px;margin:26px 0}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--brand);border-radius:14px;padding:22px 26px;margin:26px 0}
 .tldr h2{margin:0 0 10px;font-size:22px}
 .tldr ul{margin:0;padding-left:20px}
 .tldr li{margin:6px 0}
 .toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 26px;margin:26px 0;font-size:15px}
-.toc strong{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.toc strong{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#111111}
 .toc ol{margin:8px 0 0;padding-left:20px}
 .toc li{margin:3px 0}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px}
-.stat b{display:block;font:700 38px/1 'Source Serif 4',Georgia,serif;color:var(--accent)}
-.stat span{font-size:13px;line-height:1.4;color:var(--muted);display:block;margin-top:8px}
-.counter{background:var(--sand);border-radius:12px;padding:14px 18px;font-size:15px;margin:16px 0}
-.do{border:2px dashed var(--ink);border-radius:12px;padding:14px 18px;font-size:15.5px;margin:16px 0 0}
+.stat b{display:block;font:700 38px/1 'Source Serif 4',Georgia,serif;color:#111111}
+.stat span{font-size:13px;line-height:1.4;color:#111111;display:block;margin-top:8px}
+.counter{color:#111111;background:var(--card);border-radius:12px;padding:14px 18px;font-size:15px;margin:16px 0}
+.do{border:2px dashed #111111;border-radius:12px;padding:14px 18px;font-size:15.5px;margin:16px 0 0}
 .do b{background:var(--lime);padding:1px 8px;border-radius:6px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin-right:6px}
 figure{margin:24px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 12px}
-figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+figcaption{font-size:13px;color:#111111;margin-top:6px}
 figure svg{width:100%;height:auto;display:block}
 table{width:100%;border-collapse:collapse;font-size:15px;margin:20px 0;background:var(--card);border-radius:12px;overflow:hidden}
 th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--ink);color:#F6EEE1;font-weight:500;font-size:13px;letter-spacing:.05em;text-transform:uppercase}
-.cta{background:var(--ink);color:#F6EEE1;border-radius:18px;padding:28px 28px 30px;margin:38px 0}
-.cta .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);font-weight:600}
-.cta h2,.cta h3{font:700 27px/1.2 'Source Serif 4',Georgia,serif;text-transform:none;letter-spacing:0;color:#F6EEE1;margin:8px 0 10px}
-.cta p{color:#E9DDC8;margin:0 0 18px;font-size:16px}
-.btn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:600;text-decoration:none;padding:13px 24px;border-radius:99px;font-size:16px}
-.btn:hover{background:#F6EEE1;color:var(--ink)}
-.cta.soft{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.cta.soft h3{color:var(--ink)}
-.cta.soft p{color:var(--muted)}
-.cta.soft .btn{background:var(--ink);color:#F6EEE1}
-.cta.soft .btn:hover{background:var(--accent)}
-.cta.soft .k{color:var(--accent)}
+th{background:#111111;color:#FFFFFF;font-weight:500;font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+.cta{background:#111111;color:#FFFFFF;border-radius:18px;padding:28px 28px 30px;margin:38px 0}
+.cta .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#FFFFFF;font-weight:600}
+.cta h2,.cta h3{font:700 27px/1.2 'Source Serif 4',Georgia,serif;text-transform:none;letter-spacing:0;color:#FFFFFF;margin:8px 0 10px}
+.cta p{color:#FFFFFF;margin:0 0 18px;font-size:16px}
+.btn{display:inline-block;background:var(--brand);color:#FFFFFF;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:99px;font-size:16px}
+.btn:hover{background:#111111;color:#FFFFFF}
+.cta.soft{background:var(--card);color:#111111;border:1px solid var(--line)}
+.cta.soft h3{color:#111111}
+.cta.soft p{color:#111111}
+.cta.soft .btn{background:var(--brand);color:#FFFFFF}
+.cta.soft .btn:hover{background:#111111}
+.cta.soft .k{color:#111111}
 .plan{counter-reset:w;list-style:none;padding:0;margin:18px 0}
 .plan li{counter-increment:w;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px 14px 64px;margin:10px 0;position:relative}
-.plan li:before{content:"W" counter(w);position:absolute;left:16px;top:14px;font:700 20px 'Source Serif 4',serif;color:var(--accent)}
+.plan li:before{content:"W" counter(w);position:absolute;left:16px;top:14px;font:700 20px 'Source Serif 4',serif;color:#111111}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
 summary{cursor:pointer;font-weight:600;font-size:16px}
 details p{margin:10px 0 0;font-size:15.5px}
-.sources{font-size:14px;color:var(--muted)}
+.sources{font-size:14px;color:#111111}
 .sources li{margin:5px 0}
-footer{padding:30px 0 70px;font-size:13px;color:var(--muted)}
+footer{padding:30px 0 70px;font-size:13px;color:#111111}
 @media (max-width:560px){body{font-size:16px}.top{flex-direction:column;align-items:flex-start}}
+
+@media (max-width:560px){table{display:block;overflow-x:auto;white-space:normal}}
 </style>
 </head>
 <body>
@@ -181,11 +185,11 @@ footer{padding:30px 0 70px;font-size:13px;color:var(--muted)}
 <p>Nielsen's 2025 global survey found <strong>59% of marketers</strong> rank AI-driven personalization and optimization as the most impactful trend, and <strong>80% of companies</strong> use AI significantly in measurement. Adoption is uneven by region.</p>
 <figure>
   <svg viewBox="0 0 640 210" role="img" aria-label="Bar chart: share of companies using AI in measurement. North America 85%, Latin America 85%, Asia-Pacific 84%, Europe 65%.">
-    <g font-family="Poppins,sans-serif" font-size="14" fill="#211C17">
-      <text x="0" y="36">North America</text><rect x="140" y="18" width="425" height="26" rx="6" fill="#A8431F"/><text x="573" y="37" font-weight="600">85%</text>
-      <text x="0" y="82">Latin America</text><rect x="140" y="64" width="425" height="26" rx="6" fill="#A8431F"/><text x="573" y="83" font-weight="600">85%</text>
-      <text x="0" y="128">Asia-Pacific</text><rect x="140" y="110" width="420" height="26" rx="6" fill="#A8431F"/><text x="568" y="129" font-weight="600">84%</text>
-      <text x="0" y="174">Europe</text><rect x="140" y="156" width="325" height="26" rx="6" fill="#211C17"/><text x="473" y="175" font-weight="600">65%</text>
+    <g font-family="Poppins,sans-serif" font-size="14" fill="#111111">
+      <text x="0" y="36">North America</text><rect x="140" y="18" width="425" height="26" rx="6" fill="#2440E6"/><text x="573" y="37" font-weight="600">85%</text>
+      <text x="0" y="82">Latin America</text><rect x="140" y="64" width="425" height="26" rx="6" fill="#2440E6"/><text x="573" y="83" font-weight="600">85%</text>
+      <text x="0" y="128">Asia-Pacific</text><rect x="140" y="110" width="420" height="26" rx="6" fill="#2440E6"/><text x="568" y="129" font-weight="600">84%</text>
+      <text x="0" y="174">Europe</text><rect x="140" y="156" width="325" height="26" rx="6" fill="#111111"/><text x="473" y="175" font-weight="600">65%</text>
     </g>
   </svg>
   <figcaption>Companies using AI significantly or extensively in measurement, by region. Source: Nielsen 2025 Global Annual Marketing Survey.</figcaption>
@@ -209,12 +213,12 @@ footer{padding:30px 0 70px;font-size:13px;color:var(--muted)}
 <p>Ahrefs compared December 2023 with December 2025 and found AI Overviews correlate with a <strong>58% lower click-through rate</strong> for the top-ranked page. A separate randomized field experiment (Agarwal and Sen, SSRN, April 2026) measured <strong>38% fewer organic clicks</strong> where an AI Overview appeared, with zero-click searches rising from 54% to 72%.</p>
 <figure>
   <svg viewBox="0 0 640 250" role="img" aria-label="Bar chart: CTR drop caused by AI Overviews by ranking position. Position 1: 58%, 2: 50.8%, 3: 46.4%, 4: 38.8%, 5: 32.6%.">
-    <g font-family="Poppins,sans-serif" font-size="14" fill="#211C17">
-      <text x="0" y="34">Position 1</text><rect x="90" y="16" width="348" height="26" rx="6" fill="#A8431F"/><text x="446" y="35" font-weight="600">-58%</text>
-      <text x="0" y="80">Position 2</text><rect x="90" y="62" width="305" height="26" rx="6" fill="#A8431F"/><text x="403" y="81" font-weight="600">-50.8%</text>
-      <text x="0" y="126">Position 3</text><rect x="90" y="108" width="278" height="26" rx="6" fill="#A8431F"/><text x="376" y="127" font-weight="600">-46.4%</text>
-      <text x="0" y="172">Position 4</text><rect x="90" y="154" width="233" height="26" rx="6" fill="#211C17"/><text x="331" y="173" font-weight="600">-38.8%</text>
-      <text x="0" y="218">Position 5</text><rect x="90" y="200" width="196" height="26" rx="6" fill="#211C17"/><text x="294" y="219" font-weight="600">-32.6%</text>
+    <g font-family="Poppins,sans-serif" font-size="14" fill="#111111">
+      <text x="0" y="34">Position 1</text><rect x="90" y="16" width="348" height="26" rx="6" fill="#2440E6"/><text x="446" y="35" font-weight="600">-58%</text>
+      <text x="0" y="80">Position 2</text><rect x="90" y="62" width="305" height="26" rx="6" fill="#2440E6"/><text x="403" y="81" font-weight="600">-50.8%</text>
+      <text x="0" y="126">Position 3</text><rect x="90" y="108" width="278" height="26" rx="6" fill="#2440E6"/><text x="376" y="127" font-weight="600">-46.4%</text>
+      <text x="0" y="172">Position 4</text><rect x="90" y="154" width="233" height="26" rx="6" fill="#111111"/><text x="331" y="173" font-weight="600">-38.8%</text>
+      <text x="0" y="218">Position 5</text><rect x="90" y="200" width="196" height="26" rx="6" fill="#111111"/><text x="294" y="219" font-weight="600">-32.6%</text>
     </g>
   </svg>
   <figcaption>Estimated drop in organic click-through rate when an AI Overview is present. Source: Ahrefs, Feb 2026 update.</figcaption>
