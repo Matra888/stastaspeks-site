@@ -307,8 +307,14 @@
   }
   tickDeadline();
   setInterval(tickDeadline, 1000);
-  const APPLY_URL = "";
-  if (APPLY_URL) { ['applyBtn', 'applyTop', 'applyFull', 'applyDep'].forEach(id => { const a = document.getElementById(id); a.href = APPLY_URL; a.removeAttribute('aria-disabled'); }); }
+  const DEPOSIT_URL = "https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b"; // 44,50 € rezervācija
+  const FULL_URL = ""; // 89 € pilna samaksa, vēl nav saites
+  function enable(ids, url) {
+    if (!url) return;
+    ids.forEach(id => { const a = document.getElementById(id); a.href = url; a.removeAttribute('aria-disabled'); });
+  }
+  enable(['applyBtn', 'applyTop', 'applyDep'], DEPOSIT_URL);
+  enable(['applyFull'], FULL_URL);
   document.getElementById('copyBtn').addEventListener('click', async () => {
     const input = document.getElementById('refLink');
     try { await navigator.clipboard.writeText(input.value); document.getElementById('copyBtn').textContent = 'Nokopēts ✓'; }
