@@ -1,80 +1,155 @@
 <!doctype html>
-<html lang="lv">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stāsta spēks | Claude kursi un AI mārketings</title>
 <meta name="description" content="Creative AI online school. Learn by building inspiring content and marketing projects. Claude kurss latviski un angliski.">
 <link rel="canonical" href="https://stastaspeks.com/">
+<link rel="alternate" hreflang="lv" href="https://stastaspeks.com/">
+<link rel="alternate" hreflang="en" href="https://stastaspeks.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Stāsta spēks | Claude kursi un AI mārketings">
-<meta property="og:description" content="Creative AI online school. Learn by building inspiring content and marketing projects. Claude kurss latviski un angliski.">
+<meta property="og:description" content="Creative AI online school. Learn by building inspiring content and marketing projects.">
 <meta property="og:url" content="https://stastaspeks.com/">
+<meta property="og:image" content="https://stastaspeks.com/logo.png">
 <meta property="og:site_name" content="Stāsta spēks">
 <meta name="twitter:card" content="summary">
-<style>
-  :root { --ink: #1D1D1F; --muted: #6E6E73; --claude: #C15F3C; --bg: #FFFFFF; --panel: #F5F5F7; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; line-height: 1.5; }
-  main { max-width: 560px; margin: 0 auto; padding: 56px 16px 64px; text-align: center; }
-  h1 { font-size: 2rem; letter-spacing: -0.02em; margin: 0 0 8px; }
-  .muted { color: var(--muted); margin: 0 0 32px; }
-  .tagline { font-size: 1.1rem; color: var(--ink); margin: 0 0 24px; }
-  .why { text-align: left; margin: 0 0 32px; }
-  .why h2 { font-size: 1.25rem; margin: 0 0 12px; }
-  .why ul { margin: 0 0 16px; padding-left: 20px; font-size: 1.05rem; }
-  .why li { margin: 0 0 8px; }
-  .why p { margin: 0; font-size: 1rem; color: var(--muted); }
-  .why p strong { color: var(--ink); }
-  a.card { display: block; background: var(--panel); border-radius: 20px; padding: 22px 24px; margin: 0 0 14px; text-decoration: none; color: var(--ink); }
-  a.card:hover, a.card:focus-visible { outline: 3px solid var(--claude); outline-offset: 2px; }
-  a.card b { display: block; font-size: 1.2rem; color: var(--claude); }
-  a.card span { color: var(--muted); font-size: .95rem; }
-</style>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root { --bg:#FFFFFF; --panel:#F5F5F7; --ink:#111111; --muted:#333333; --line:#D2D2D7; --brand:#2440E6; --brand-ink:#FFFFFF; color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; line-height:1.55; }
+  a { color:var(--ink); }
+  .bar { position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:1px solid var(--line); }
+  .bar-in { max-width:960px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:700; }
+  .brand img { width:40px; height:40px; display:block; }
+  nav.menu { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  nav.menu a { text-decoration:none; font-weight:600; padding:9px 14px; border-radius:999px; }
+  nav.menu a:hover { background:var(--panel); }
+  nav.menu a.cta-nav { background:var(--brand); color:var(--brand-ink); }
+  nav.menu a.cta-nav:hover { background:#111111; }
+  select.lang { font:inherit; font-weight:600; padding:9px 12px; border:1px solid var(--line); border-radius:999px; background:#FFFFFF; color:var(--ink); cursor:pointer; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:clamp(2rem,7vw,2.8rem); letter-spacing:-0.02em; margin:0 0 12px; text-align:center; }
+  .tagline { font-size:1.1rem; text-align:center; margin:0 0 40px; }
+  section { margin:0 0 40px; }
+  h2 { font-size:1.25rem; margin:0 0 12px; }
+  ul.points { margin:0; padding-left:20px; }
+  ul.points li { margin:0 0 8px; font-size:1.05rem; }
+  .note { font-size:1.02rem; margin:0; }
+  .courses { display:grid; gap:14px; }
+  .card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:22px 24px; text-decoration:none; }
+  .card:hover { border-color:var(--brand); }
+  .card b { display:block; font-size:1.2rem; margin-bottom:4px; }
+  .card span { color:var(--muted); }
+  .join { text-align:center; margin-top:8px; }
+  .join a { display:inline-block; background:#128C4A; color:#FFFFFF; text-decoration:none; font-weight:700; padding:14px 26px; border-radius:999px; }
+  footer { max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:.95rem; }
+  footer a { color:var(--ink); }
+  @media (max-width:560px){ nav.menu { width:100%; justify-content:flex-end; } }
+</style>
 </head>
 <body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="/" aria-label="Stāsta spēks">
+      <img src="/logo.png" alt="" width="40" height="40">
+      <span>STĀSTA SPĒKS</span>
+    </a>
+    <nav class="menu" aria-label="Galvenā izvēlne">
+      <a href="#courses" data-i18n="nav_courses">Kursi</a>
+      <a href="/blog/" data-i18n="nav_blog">Blogs</a>
+      <select class="lang" id="lang" aria-label="Valoda / Language">
+        <option value="lv">Latviešu</option>
+        <option value="en">English</option>
+      </select>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <img src="/logo.png" alt="Stāsta spēks" width="96" height="96" style="display:block;margin:0 auto 16px">
   <h1>STĀSTA SPĒKS</h1>
-  <p class="tagline">Creative AI online school. Learn by building inspiring content and marketing projects.</p>
+  <p class="tagline" data-i18n="tagline">Creative AI online school. Learn by building inspiring content and marketing projects.</p>
 
-  <section class="why" aria-labelledby="gain-h">
-    <h2 id="gain-h">What's in it for you</h2>
-    <ul>
-      <li>Build a project you can use the same day.</li>
-      <li>Learn in a space where curiosity is welcome and nobody is left behind.</li>
+  <section aria-labelledby="gain-h">
+    <h2 id="gain-h" data-i18n="gain_h">What's in it for you</h2>
+    <ul class="points">
+      <li data-i18n="gain_1">Build a project you can use the same day.</li>
+      <li data-i18n="gain_2">Learn in a space where curiosity is welcome and nobody is left behind.</li>
     </ul>
   </section>
 
-  <section class="why" aria-labelledby="for-h">
-    <h2 id="for-h">Who it's for</h2>
-    <ul>
-      <li>Entrepreneurs with their own service or product</li>
-      <li>Marketing managers</li>
-      <li>Content creators</li>
-      <li>E-commerce specialists</li>
+  <section aria-labelledby="for-h">
+    <h2 id="for-h" data-i18n="for_h">Who it's for</h2>
+    <ul class="points">
+      <li data-i18n="for_1">Entrepreneurs with their own service or product</li>
+      <li data-i18n="for_2">Marketing managers</li>
+      <li data-i18n="for_3">Content creators</li>
+      <li data-i18n="for_4">E-commerce specialists</li>
     </ul>
   </section>
 
-  <section class="why">
-    <p>Stāsta Spēks was created by <strong>Mētra</strong>, who believes we never stop having the potential to become more creative, knowledgeable and capable.</p>
+  <section>
+    <p class="note" data-i18n="founder">Stāsta Spēks was created by <strong>Mētra</strong>, who believes we never stop having the potential to become more creative, knowledgeable and capable.</p>
   </section>
 
-  <p class="muted">Choose your course</p>
-  <a class="card" href="/7dienu/"><b>Claude course in Latvian</b><span>Text, design systems and analytics</span></a>
-  <a class="card" href="/3week/"><b>3-Week Claude Challenge</b><span>8 hands-on tasks. Join any time.</span></a>
-
-  <section id="blog" aria-labelledby="blog-h" style="margin:40px 0 0">
-    <h2 id="blog-h" style="font-size:1.25rem;margin:0 0 12px">Blog</h2>
-    <a class="card" href="/blog/ai-in-marketing-2026/"><b>AI in Marketing 2026: Data on What Works, What Doesn't</b><span>8 min read · English</span></a>
-    <a class="card" href="/blog/ai-in-marketing-2026-lv/"><b>AI mārketingā 2026: dati par to, kas strādā un kas ne</b><span>8 min lasīšanas · Latviski</span></a>
-    <a class="card" href="/blog/how-to-sell-claude-skills/"><b>How to Sell Claude Skills: A Practical Guide</b><span>7 min read · English</span></a>
-    <a class="card" href="/blog/how-to-sell-claude-skills-lv/"><b>Kā pārdot Claude prasmes: praktisks ceļvedis</b><span>7 min lasīšanas · Latviski</span></a>
+  <section id="courses" aria-labelledby="courses-h">
+    <h2 id="courses-h" data-i18n="courses_h">Courses</h2>
+    <div class="courses">
+      <a class="card" href="/7dienu/"><b data-i18n="c1_t">Claude course in Latvian</b><span data-i18n="c1_s">Text, design systems and analytics</span></a>
+      <a class="card" href="/3week/"><b data-i18n="c2_t">3-Week Claude Challenge</b><span data-i18n="c2_s">8 hands-on tasks. Join any time.</span></a>
+    </div>
   </section>
 
-  <p style="margin:32px 0 0"><a href="https://chat.whatsapp.com/CxlTuUm6WCQ6ZPOVtBMsni" target="_blank" rel="noopener" style="display:inline-block;background:#128C4A;color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px">Join our community</a></p>
+  <section class="join" aria-labelledby="join-h">
+    <h2 id="join-h" data-i18n="join_h">Join our community</h2>
+    <a href="https://chat.whatsapp.com/CxlTuUm6WCQ6ZPOVtBMsni" target="_blank" rel="noopener" data-i18n="join_btn">Join our community</a>
+  </section>
 </main>
+
+<footer>Stāsta spēks · <a href="/privatums/" data-i18n="privacy">Privātuma politika</a></footer>
+
+<script>
+  // Language switch: remembers the choice and translates this page
+  const T = {
+    lv: {
+      nav_courses: 'Kursi', nav_blog: 'Blogs',
+      tagline: 'Radošā AI tiešsaistes skola. Mācies, veidojot iedvesmojošus satura un mārketinga projektus.',
+      gain_h: 'Ko tu iegūsti', gain_1: 'Izveido projektu, ko vari izmantot jau šodien.', gain_2: 'Mācies vietā, kur zinātkāre ir laipni gaidīta un neviens nepaliek malā.',
+      for_h: 'Kam tas paredzēts', for_1: 'Uzņēmējiem ar savu pakalpojumu vai produktu', for_2: 'Mārketinga vadītājiem', for_3: 'Satura veidotājiem', for_4: 'E-komercijas speciālistiem',
+      founder: 'Stāsta Spēks radīja <strong>Mētra</strong>. Viņa tic, ka mums vienmēr ir potenciāls kļūt radošākiem, zinošākiem un spējīgākiem.',
+      courses_h: 'Kursi', c1_t: 'Claude kurss latviski', c1_s: 'Teksti, dizaina sistēma un analītika', c2_t: '3-Week Claude Challenge', c2_s: '8 praktiski uzdevumi. Pievienoties var jebkurā brīdī.',
+      join_h: 'Pievienojies kopienai', join_btn: 'Pievienoties kopienai', privacy: 'Privātuma politika'
+    },
+    en: {
+      nav_courses: 'Courses', nav_blog: 'Blog',
+      tagline: 'Creative AI online school. Learn by building inspiring content and marketing projects.',
+      gain_h: "What's in it for you", gain_1: 'Build a project you can use the same day.', gain_2: 'Learn in a space where curiosity is welcome and nobody is left behind.',
+      for_h: "Who it's for", for_1: 'Entrepreneurs with their own service or product', for_2: 'Marketing managers', for_3: 'Content creators', for_4: 'E-commerce specialists',
+      founder: 'Stāsta Spēks was created by <strong>Mētra</strong>, who believes we never stop having the potential to become more creative, knowledgeable and capable.',
+      courses_h: 'Courses', c1_t: 'Claude course in Latvian', c1_s: 'Text, design systems and analytics', c2_t: '3-Week Claude Challenge', c2_s: '8 hands-on tasks. Join any time.',
+      join_h: 'Join our community', join_btn: 'Join our community', privacy: 'Privacy policy'
+    }
+  };
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const v = T[l][el.dataset.i18n];
+      if (v !== undefined) el.innerHTML = v;
+    });
+    document.getElementById('lang').value = l;
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  const sel = document.getElementById('lang');
+  let start = 'en';
+  try { start = localStorage.getItem('lang') || (navigator.language || '').toLowerCase().startsWith('lv') ? 'lv' : 'en'; } catch (e) {}
+  setLang(start);
+  sel.addEventListener('change', () => setLang(sel.value));
+</script>
 </body>
 </html>
