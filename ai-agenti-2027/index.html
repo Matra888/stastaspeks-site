@@ -86,6 +86,11 @@
   .tbtn { display:inline-block; padding:12px 22px; border-radius:999px; border:2px solid #111111; background:#FFFFFF; color:#111111; font-weight:700; text-decoration:none; }
   .team h2 { margin:0 0 8px; font-size:1.15rem; }
   .team p { margin:0 0 12px; }
+  .refsm { padding:12px 14px; margin:20px 0 0; border-radius:14px; }
+  .refsm h3 { margin:0 0 4px; font-size:.95rem; }
+  .refsm p { margin:0 0 8px; font-size:.9rem; }
+  .refsm input { padding:8px 12px; font-size:.9rem; }
+  .refsm .btn2 { padding:8px 14px; font-size:.9rem; }
   .ref { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:20px 22px; margin:24px 0 0; }
   .ref h2 { margin:0 0 8px; font-size:1.15rem; }
   .ref p { margin:0 0 12px; }
@@ -179,15 +184,6 @@
     <p style="margin:14px 0 0;font-weight:700">Vietu skaits ir ierobežots: maksimums 30 dalībnieki.</p>
   </div>
 
-  <div class="ref">
-    <h2>Atved draugu, saņem 20% atlaidi katrs</h2>
-    <p>Kopā mācīties ir jautrāk, un tas motivē vairāk. Nosūti draugam saiti:</p>
-    <div class="row">
-      <input id="refLink" type="text" readonly value="https://stastaspeks.com/ai-agenti-2027/?ref=draugs" aria-label="Atsauces saite">
-      <button class="btn2" id="copyBtn" type="button">Kopēt saiti</button>
-    </div>
-  </div>
-
   <h2>Biežākie jautājumi</h2>
   <details><summary>Vai jābūt programmētājam?</summary><p>Nē. Kurss ir mārketingam, nevis programmēšanai.</p></details>
   <details><summary>Vai ieraksti ir pieejami pēc nodarbības?</summary><p>Jā. Video nodarbības ir pieejamas, lai skatītos, kad tev der, un katru otrdienu parādās jauns uzdevums.</p></details>
@@ -217,6 +213,15 @@
       <figcaption>Piemērs: nedēļas satura plāns ar dienām, formātiem un tēmām.</figcaption>
     </figure>
   </section>
+
+  <div class="ref refsm">
+    <h3>Atved draugu, saņem 20% atlaidi katrs</h3>
+    <p>Nosūti draugam saiti:</p>
+    <div class="row">
+      <input id="refLink" type="text" readonly value="https://stastaspeks.com/ai-agenti-2027/?ref=draugs" aria-label="Atsauces saite">
+      <button class="btn2" id="copyBtn" type="button">Kopēt saiti</button>
+    </div>
+  </div>
 
   <p class="contact">Jautājumi? Raksti uz <a href="mailto:stastaspeks@gmail.com">stastaspeks@gmail.com</a>.</p>
 </main>
