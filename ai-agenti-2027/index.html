@@ -22,10 +22,12 @@
   .badge { display:inline-block; background:var(--pop); color:#FFFFFF; font-weight:700; font-size:.85rem; padding:6px 14px; border-radius:999px; margin:0 0 16px; }
   h1 { font-size:clamp(1.8rem,5.5vw,2.4rem); line-height:1.15; margin:0 0 10px; letter-spacing:-0.02em; }
   .sub { font-size:1.15rem; color:var(--muted); margin:0 0 24px; }
+  .hl { background:#FFE14D; color:#111111; font-weight:700; padding:4px 12px; border-radius:10px; display:inline-block; }
   .price { background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:20px 22px; margin:0 0 24px; }
   .price .now { font-size:2.2rem; font-weight:800; color:var(--ok); line-height:1; }
   .price .later { color:var(--muted); margin:8px 0 0; }
   .price .later b { color:var(--ink); }
+  .fomo { background:var(--pop); color:#FFFFFF; font-size:.8rem; border-radius:999px; padding:4px 10px; vertical-align:middle; font-weight:700; }
   .price .off { background:var(--ok); color:#FFFFFF; font-size:.85rem; border-radius:999px; padding:4px 10px; vertical-align:middle; }
   .deadline { margin:16px 0 0; }
   .deadline .dl-t { margin:0; color:var(--muted); font-size:.95rem; font-weight:600; }
@@ -84,18 +86,19 @@
 <main>
   <span class="badge">Reģistrācija 2027. gadam ir atvērta</span>
   <h1>Jauns kurss: AI aģenti mārketingam</h1>
-  <p class="sub">Izdari darbu ātrāk, atstāj sev laiku radošumam.</p>
+  <p class="sub"><span class="hl">Izdari darbu ātrāk, atstāj sev laiku radošumam.</span></p>
 
   <div class="price">
-    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> 89 € <span class="off">−70%</span></div>
+    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> 89 € <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
     <p class="later" style="margin-top:6px">Īpašā cena līdz 27. decembrim.</p>
     <p class="later">No <b>27. decembra</b> cena stipri paaugstinās un būs <b>178 €</b>.</p>
-    <p class="later"><b>Rezervē īpašo cenu:</b> 50% priekšapmaksa (44,50 €), pārējo samaksā vēlāk. Vietu skaits ir ierobežots: <b>maksimums 30 dalībnieki</b>.</p>
+    <p class="later"><b>Rezervē īpašo cenu:</b> 50% priekšapmaksa (44,50 €), pārējo samaksā vēlāk.</p>
     <div class="deadline" data-deadline><p class="dl-t">Īpašā cena beidzas 27. decembrī, plkst. 23.59 (Rīgas laiks)</p><div class="split" data-split></div></div>
   </div>
 
-  <p class="when"><b>Sākums:</b> 2027. gada janvāra 2. nedēļā.<br>
-  Katru otrdienu jauna video nodarbība ar uzdevumu. Reizi divās nedēļās tiešsaistes zvans: atsauksmes, jautājumi un pieredzes apmaiņa.</p>
+  <p class="when"><b>Kurss:</b> no 5. janvāra līdz 26. janvārim. Pieeja kursa ierakstiem 2 mēneši.<br>
+  Katru otrdienu jauna video nodarbība ar uzdevumu.<br>
+  <b>2 tiešsaistes zvani:</b> 15. un 22. janvārī, atsauksmēm, jautājumiem un pieredzes apmaiņai. Ja nevari piedalīties, skaties ierakstus savā laikā.</p>
   <p class="when"><b>Kopiena:</b> dalībniekiem ir kopīga WhatsApp grupa, kur iepazīties ar citiem savas nozares profesionāļiem un dalīties pieredzē.</p>
 
   <h2>Ko tu iegūsi</h2>
@@ -122,11 +125,12 @@
       <li>SEO un AEO audits: kā sakārtot lapu meklētājiem un AI atbildēm.</li>
       <li>B2B pārdošanas prasme: sarunu sagatavošana un piedāvājumi.</li>
     </ul>
-    <p style="margin:0;font-size:.85rem;color:var(--muted)">Plus: B2B mārketings ar ChatGPT (maksas versija), ko pati lietoju B2B klientu mārketingā.</p></div>
+  </div>
 
   <div class="cta">
-    <p>Rezervē savu vietu ar 50% priekšapmaksu. Vietu skaits ir ierobežots līdz 30 dalībniekiem.</p>
+    <p>Rezervē savu vietu ar 50% priekšapmaksu.</p>
     <a class="btn" id="applyBtn" aria-disabled="true">Rezervēt vietu · 44,50 €</a>
+    <p style="margin:14px 0 0;font-weight:700">Vietu skaits ir ierobežots: maksimums 30 dalībnieki.</p>
   </div>
 
   <div class="ref">
