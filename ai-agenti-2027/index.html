@@ -153,7 +153,8 @@
     <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> 89 € <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
     <p class="later" style="margin-top:6px">Īpašā cena līdz 27. decembrim.</p>
     <p class="later" style="margin:18px 0 14px"><b>Rezervē īpašo cenu:</b> samaksa 50% jau šodien – 44,50 €.</p>
-    <div class="deadline" data-deadline><p class="dl-t">Īpašā cena beidzas 27. decembrī, plkst. 23.59 (Rīgas laiks)</p><div class="split" data-split></div></div>
+    <a class="btn" id="applyTop" aria-disabled="true" style="margin:4px 0 14px">Rezervēt vietu · 44,50 €</a>
+    <div class="deadline" data-deadline><p class="dl-t">Beidzas 27. decembrī, plkst. 23.59 (Rīgas laiks)</p><div class="split" data-split></div></div>
   </div>
 
   <section class="kgain" aria-labelledby="kgainTitle">
@@ -297,7 +298,7 @@
   tickDeadline();
   setInterval(tickDeadline, 1000);
   const APPLY_URL = "";
-  if (APPLY_URL) { const a = document.getElementById('applyBtn'); a.href = APPLY_URL; a.removeAttribute('aria-disabled'); }
+  if (APPLY_URL) { ['applyBtn', 'applyTop'].forEach(id => { const a = document.getElementById(id); a.href = APPLY_URL; a.removeAttribute('aria-disabled'); }); }
   document.getElementById('copyBtn').addEventListener('click', async () => {
     const input = document.getElementById('refLink');
     try { await navigator.clipboard.writeText(input.value); document.getElementById('copyBtn').textContent = 'Nokopēts ✓'; }
