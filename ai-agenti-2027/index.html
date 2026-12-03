@@ -77,6 +77,12 @@
   .cta p { margin:0 0 16px; color:#FFFFFF; }
   .btn { display:inline-block; background:var(--brand); color:#FFFFFF; text-decoration:none; font-weight:700; padding:14px 26px; border-radius:999px; border:0; font-size:1rem; cursor:pointer; font-family:inherit; }
   .btn[aria-disabled="true"] { background:#9AA3C7; pointer-events:none; }
+  .kgain { margin:28px 0 0; }
+  .kgain h2 { margin:0 0 16px; }
+  .kitem { display:flex; gap:16px; align-items:flex-start; background:#FAF8F3; border-radius:18px; padding:18px 20px; margin:0 0 12px; }
+  .kitem .ck { flex:0 0 36px; width:36px; height:36px; margin-top:2px; }
+  .kitem h3 { margin:0 0 6px; font-size:1.1rem; color:#111111; }
+  .kitem p { margin:0; color:#444444; line-height:1.5; }
   .kdesc { margin:32px 0 0; }
   .kdesc h2 { margin:0 0 12px; }
   .kdesc p { margin:0 0 14px; line-height:1.5; }
@@ -145,23 +151,12 @@
     </ul>
   </div>
 
-  <h2>Ko tu iegūsi</h2>
-  <div class="cols">
-    <div class="box win"><h3>Ieguvumi</h3>
-      <ul>
-        <li>Darbu, ko tagad dari stundās, izpildīsi minūtēs ar AI aģentiem.</li>
-        <li>Iemācīsies iestatīt aģentus savai komandai vai pats sev.</li>
-        <li>Saņemsi gatavas darbplūsmas, ko vari izmantot jau pirmajā nedēļā.</li>
-      </ul>
-    </div>
-    <div class="box lose"><h3>Ko palaidīsi garam</h3>
-      <ul>
-        <li>Stundas, kas pazūd uz atkārtotiem pārskatiem, aprakstiem un e-pastiem.</li>
-        <li>Idejas, kas paliek plauktā, jo nav laika tās īstenot.</li>
-        <li>Priekšrocību pret konkurentiem, kas jau strādā ar aģentiem.</li>
-      </ul>
-    </div>
-  </div>
+  <section class="kgain" aria-labelledby="kgainTitle">
+    <h2 id="kgainTitle">Ko tu iegūsi</h2>
+      <div class="kitem"><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#8BC34A" stroke-width="2.4"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Gatavus AI aģentus darbam</h3><p>Tu uzbūvē aģentus, kas dara tavus atkārtotos mārketinga uzdevumus.</p></div></div>
+      <div class="kitem"><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#8BC34A" stroke-width="2.4"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Ātrāk padarītu darbu</h3><p>Uzdevumi, kas aizņēma stundas, tiek izdarīti īsākā laikā.</p></div></div>
+      <div class="kitem"><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#8BC34A" stroke-width="2.4"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Laiku radošumam</h3><p>Atbrīvotais laiks paliek idejām, kampaņām un stratēģijai.</p></div></div>
+  </section>
 
   <section class="bonusw" aria-labelledby="bonusTitle">
     <p class="beyebrow">🎁 Bonuss</p>
