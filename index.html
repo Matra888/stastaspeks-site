@@ -63,7 +63,7 @@
     </a>
     <nav class="menu" aria-label="Galvenā izvēlne">
       <a href="#courses" data-i18n="nav_courses">Kursi</a>
-      <a href="/blog/" data-i18n="nav_blog">Blogs</a>
+      <a href="/blog/" id="blogLink" data-i18n="nav_blog">Blogs</a>
       <select class="lang" id="lang" aria-label="Valoda / Language">
         <option value="lv">Latviešu</option>
         <option value="en">English</option>
@@ -143,6 +143,7 @@
       if (v !== undefined) el.innerHTML = v;
     });
     document.getElementById('lang').value = l;
+    document.getElementById('blogLink').href = l === 'lv' ? '/blog/lv/' : '/blog/';
     try { localStorage.setItem('lang', l); } catch (e) {}
   }
   const sel = document.getElementById('lang');

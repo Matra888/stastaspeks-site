@@ -98,9 +98,27 @@ footer{padding:30px 0 70px;font-size:13px;color:#111111}
 @media (max-width:560px){body{font-size:16px}.top{flex-direction:column;align-items:flex-start}}
 
 @media (max-width:560px){table{display:block;overflow-x:auto;white-space:normal}}
+
+  .site-bar{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #D2D2D7;font-family:system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+  .site-bar-in{max-width:1040px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .site-bar .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;color:#111111}
+  .site-bar .brand img{width:36px;height:36px;display:block}
+  .site-bar nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .site-bar nav a{color:#111111;text-decoration:none;font-weight:600;padding:8px 13px;border-radius:999px}
+  .site-bar nav a:hover{background:#F5F5F7}
+  .site-bar select{font:inherit;font-weight:600;padding:8px 12px;border:1px solid #D2D2D7;border-radius:999px;background:#FFFFFF;color:#111111;cursor:pointer}
 </style>
 </head>
 <body>
+<header class="site-bar"><div class="site-bar-in">
+  <a class="brand" href="/" aria-label="Stāsta spēks"><img src="/logo.png" alt="" width="36" height="36"><span>STĀSTA SPĒKS</span></a>
+  <nav aria-label="Galvenā izvēlne">
+    <a href="/#courses">Kursi</a>
+    <a href="/blog/lv/">Blogs</a>
+    <select aria-label="Valoda / Language" onchange="location.href=this.value"><option value="/blog/how-to-sell-claude-skills-lv/" selected>Latviešu</option><option value="/blog/how-to-sell-claude-skills/" >English</option></select>
+  </nav>
+</div></header>
+
 <div class="top">
   <nav class="crumbs" aria-label="Maršruts"><a href="/">Sākums</a> › <a href="/#blog">Blogs</a> › Claude</nav>
   <a href="/"><img src="/logo.png" alt="Stāsta spēks" width="40" height="40" style="display:block"></a>
