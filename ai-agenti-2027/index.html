@@ -26,6 +26,16 @@
   .price .now { font-size:2.2rem; font-weight:800; color:var(--ok); line-height:1; }
   .price .later { color:var(--muted); margin:8px 0 0; }
   .price .later b { color:var(--ink); }
+  .price .off { background:var(--ok); color:#FFFFFF; font-size:.85rem; border-radius:999px; padding:4px 10px; vertical-align:middle; }
+  .deadline { margin:16px 0 0; }
+  .deadline .dl-t { margin:0; color:var(--muted); font-size:.95rem; font-weight:600; }
+  .split { display:flex; justify-content:flex-start; gap:.6rem; margin-top:10px; flex-wrap:wrap; }
+  .unit { display:flex; flex-direction:column; align-items:center; gap:.4rem; }
+  .unit > div { display:flex; gap:4px; }
+  .unit small { font-size:.7rem; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+  .flap { display:inline-block; min-width:1.05em; padding:.3em .2em; background:linear-gradient(#262A31 49%, #0F1115 49%, #0F1115 51%, #1D1D1F 51%); color:#FFFFFF; border-radius:7px; font:800 1.6rem/1 system-ui, sans-serif; text-align:center; box-shadow:0 6px 14px -6px rgba(0,0,0,.6); }
+  .unit.live .flap { color:#FF5CA8; }
+  .unit.live small { color:#D61F69; font-weight:700; }
   .when { margin:0 0 28px; }
   h2 { font-size:1.3rem; margin:32px 0 12px; }
   .cols { display:grid; grid-template-columns:1fr; gap:14px; }
@@ -77,9 +87,11 @@
   <p class="sub">Izdari darbu ātrāk, atstāj sev laiku radošumam.</p>
 
   <div class="price">
-    <div class="now">89 € <span style="font-size:1rem;font-weight:600;color:var(--ink)">līdz gada beigām</span></div>
-    <p class="later">No <b>27. decembra</b> cena dubultojas un būs <b>178 €</b>.</p>
+    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> 89 € <span class="off">−70%</span></div>
+    <p class="later" style="margin-top:6px">Īpašā cena līdz 27. decembrim.</p>
+    <p class="later">No <b>27. decembra</b> cena stipri paaugstinās un būs <b>178 €</b>.</p>
     <p class="later"><b>Rezervē īpašo cenu:</b> 50% priekšapmaksa (44,50 €), pārējo samaksā vēlāk. Vietu skaits ir ierobežots: <b>maksimums 30 dalībnieki</b>.</p>
+    <div class="deadline" data-deadline><p class="dl-t">Īpašā cena beidzas 27. decembrī, plkst. 23.59 (Rīgas laiks)</p><div class="split" data-split></div></div>
   </div>
 
   <p class="when"><b>Sākums:</b> 2027. gada janvāra 2. nedēļā.<br>
@@ -104,7 +116,13 @@
     </div>
   </div>
 
-  <p class="bonus"><b>Bonuss:</b> B2B mārketings ar ChatGPT (maksas versija). Metodes, ko pati lietoju B2B klientu mārketingā.</p>
+  <div class="bonus"><p style="margin:0 0 8px"><b>Bonuss: visa prasmju sistēma (3 prasmes)</b></p>
+    <ul style="margin:0 0 12px;padding-left:20px">
+      <li>Anti-MI rakstīšanas prasme: teksti, kas skan dabiski, nevis kā mašīna.</li>
+      <li>SEO un AEO audits: kā sakārtot lapu meklētājiem un AI atbildēm.</li>
+      <li>B2B pārdošanas prasme: sarunu sagatavošana un piedāvājumi.</li>
+    </ul>
+    <p style="margin:0;font-size:.85rem;color:var(--muted)">Plus: B2B mārketings ar ChatGPT (maksas versija), ko pati lietoju B2B klientu mārketingā.</p></div>
 
   <div class="cta">
     <p>Rezervē savu vietu ar 50% priekšapmaksu. Vietu skaits ir ierobežots līdz 30 dalībniekiem.</p>
@@ -131,6 +149,20 @@
 
 <script>
   // Payment link will be connected here once the enrollment link is ready
+  const DEADLINE = Date.UTC(2026, 11, 27, 21, 59, 0); // 27 Dec 2026 23:59 Riga (UTC+2)
+  function tickDeadline() {
+    const left = DEADLINE - Date.now();
+    const pad = n => String(n).padStart(2, "0");
+    document.querySelectorAll("[data-deadline]").forEach(box => {
+      if (left <= 0) { box.hidden = true; return; }
+      const sec = Math.floor(left / 1000);
+      const units = [[Math.floor(sec / 86400), "dienas"], [Math.floor(sec % 86400 / 3600), "stundas"], [Math.floor(sec % 3600 / 60), "min"], [sec % 60, "sek"]];
+      box.querySelector("[data-split]").innerHTML = units.map(([v, label], i) =>
+        `<div class="unit${i === 3 ? " live" : ""}"><div>${pad(v).split("").map(c => `<span class="flap">${c}</span>`).join("")}</div><small>${label}</small></div>`).join("");
+    });
+  }
+  tickDeadline();
+  setInterval(tickDeadline, 1000);
   const APPLY_URL = "";
   if (APPLY_URL) { const a = document.getElementById('applyBtn'); a.href = APPLY_URL; a.removeAttribute('aria-disabled'); }
   document.getElementById('copyBtn').addEventListener('click', async () => {
