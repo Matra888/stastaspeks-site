@@ -84,6 +84,13 @@
   .kitem h3 { margin:0 0 6px; font-size:1.1rem; color:#111111; }
   .kitem p { margin:0; color:#444444; line-height:1.5; }
   .kmiss { background:#ECE4D7; }
+  .orgw { margin:32px 0 0; }
+  .orgw h2 { margin:0 0 16px; }
+  .orgg { display:grid; grid-template-columns:1fr; gap:14px; }
+  @media (min-width:640px) { .orgg { grid-template-columns:1fr 1fr; } }
+  .ot { background:#FFFFFF; border:1px solid #111111; border-radius:16px; padding:18px 20px; border-top:6px solid #FFE14D; }
+  .ol { display:block; font-size:.78rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:#111111; margin:0 0 6px; }
+  .ot p { margin:0; color:#333333; line-height:1.5; }
   .kdesc { margin:32px 0 0; }
   .kdesc h2 { margin:0 0 12px; }
   .wk { background:#FFFFFF; border:1px solid #111111; border-radius:16px; padding:18px 20px; margin:0 0 14px; }
@@ -229,14 +236,15 @@
       <img src="img/content-plan.png" alt="Nedēļas satura plāns ar dienām, formātiem un tēmām" loading="lazy" width="1181" height="1403">
       <figcaption>Piemērs: nedēļas satura plāns ar dienām, formātiem un tēmām.</figcaption>
     </figure>
-  <div class="gain">
-    <h3>Kursa organizācija</h3>
-    <ul>
-      <li><b>Kurss:</b> no 5. janvāra līdz 26. janvārim. Pieeja ierakstiem 2 mēnešus.</li>
-      <li><b>2 tiešsaistes zvani:</b> 15. un 22. janvārī. Atsauksmēm, jautājumiem un pieredzes apmaiņai. Ja nevari piedalīties, skaties ierakstus savā laikā.</li>
-      <li><b>Kopiena:</b> kopīga WhatsApp grupa, kur iepazīties ar citiem savas nozares profesionāļiem.</li>
-    </ul>
-  </div>
+  <section class="orgw" aria-labelledby="orgTitle">
+    <h2 id="orgTitle">Kursa organizācija</h2>
+    <div class="orgg">
+      <div class="ot"><span class="ol">Kurss</span><p>No 5. janvāra līdz 26. janvārim. Pieeja ierakstiem 2 mēnešus.</p></div>
+      <div class="ot"><span class="ol">Nodarbības</span><p>Katru otrdienu jauna video nodarbība ar uzdevumu.</p></div>
+      <div class="ot"><span class="ol">Tiešsaistes zvani</span><p>15. un 22. janvārī. Atsauksmēm, jautājumiem un pieredzes apmaiņai. Ja nevari piedalīties, skaties ierakstus savā laikā.</p></div>
+      <div class="ot"><span class="ol">Kopiena</span><p>Kopīga WhatsApp grupa, kur iepazīties ar citiem savas nozares profesionāļiem.</p></div>
+    </div>
+  </section>
   </section>
 
   <div class="btotal kval">
