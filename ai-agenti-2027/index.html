@@ -52,6 +52,23 @@
   .gain ul { margin:0; padding-left:18px; }
   .gain li { margin:0; padding:0; line-height:1.4; font-size:.95rem; }
   .gain li + li { margin-top:6px; }
+  .bonusw { margin:28px 0 8px; }
+  .bonusw h2 { margin:0 0 16px; }
+  .bgrid { display:grid; grid-template-columns:1fr; gap:18px; }
+  @media (min-width:720px) { .bgrid { grid-template-columns:repeat(3,1fr); } }
+  .bcard { position:relative; background:#FFFFFF; border:2px solid #111111; border-radius:16px; padding:18px 18px 16px; box-shadow:0 4px 0 #111111, 0 12px 0 #FFE14D, 0 20px 28px rgba(0,0,0,.18); transform:perspective(700px) rotateX(3deg); transition:transform .2s ease; }
+  .bcard:hover { transform:perspective(700px) rotateX(0deg) translateY(-4px); }
+  .btag { display:inline-block; background:#FFE14D; color:#111111; font-weight:700; font-size:.8rem; border-radius:999px; padding:3px 10px; margin-bottom:10px; }
+  .bcard h3 { margin:0 0 6px; font-size:1.05rem; }
+  .bcard p { margin:0 0 12px; font-size:.95rem; line-height:1.4; }
+  .bprice { display:flex; align-items:baseline; gap:10px; }
+  .bprice s { color:#555555; font-weight:600; }
+  .bprice b { font-size:1.35rem; color:#111111; }
+  .btotal { margin-top:20px; background:#111111; color:#FFFFFF; border-radius:16px; padding:18px 20px; text-align:center; }
+  .btotal p { margin:0 0 4px; }
+  .btotal s { color:#CCCCCC; }
+  .btotal .bzero { font-size:1.6rem; font-weight:800; color:#FFE14D; }
+  .btotal .bnote { font-size:.9rem; margin:6px 0 0; color:#FFFFFF; }
   .bonus { font-size:.92rem; color:var(--muted); margin:18px 0 0; padding-top:12px; border-top:1px solid var(--line); }
   .cta { background:var(--ink); color:#FFFFFF; border-radius:18px; padding:26px; margin:36px 0 0; text-align:center; }
   .cta p { margin:0 0 16px; color:#FFFFFF; }
@@ -128,14 +145,19 @@
     </div>
   </div>
 
-  <div class="bonus"><p style="margin:0 0 8px"><b>Bonuss: visa prasmju sistēma (3 prasmes)</b></p>
-    <ul style="margin:0 0 12px;padding-left:20px">
-      <li>Anti-MI rakstīšanas prasme: teksti, kas skan dabiski, nevis kā mašīna.</li>
-      <li>SEO un AEO audits: kā sakārtot lapu meklētājiem un AI atbildēm.</li>
-      <li>B2B pārdošanas prasme: sarunu sagatavošana un piedāvājumi.</li>
-    </ul>
-    <p style="margin:0">Parasti katra prasme maksā 29 €. Tagad visas trīs ir bonusā, ja reģistrējies pirms 2027. gada.</p>
-  </div>
+  <section class="bonusw" aria-labelledby="bonusTitle">
+    <h2 id="bonusTitle">Bonuss: visa prasmju sistēma</h2>
+    <div class="bgrid">
+      <div class="bcard"><span class="btag">Bonuss 1</span><h3>Anti-MI rakstīšanas prasme</h3><p>Teksti, kas skan dabiski, nevis kā mašīna.</p><div class="bprice"><s>29 €</s><b>0 €</b></div></div>
+      <div class="bcard"><span class="btag">Bonuss 2</span><h3>SEO un AEO audits</h3><p>Kā sakārtot lapu meklētājiem un AI atbildēm.</p><div class="bprice"><s>29 €</s><b>0 €</b></div></div>
+      <div class="bcard"><span class="btag">Bonuss 3</span><h3>B2B pārdošanas prasme</h3><p>Sarunu sagatavošana un piedāvājumi.</p><div class="bprice"><s>29 €</s><b>0 €</b></div></div>
+    </div>
+    <div class="btotal">
+      <p>Kopējā vērtība: <s>87 €</s></p>
+      <p class="bzero">Tagad: 0 €</p>
+      <p class="bnote">Ja reģistrējies pirms 2027. gada.</p>
+    </div>
+  </section>
 
   <div class="cta">
     <p>Rezervē savu vietu ar 50% priekšapmaksu.</p>
