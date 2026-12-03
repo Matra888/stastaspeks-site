@@ -105,6 +105,18 @@ footer{padding:30px 0 70px;font-size:13px;color:#111111}
 
 
 @media (max-width:560px){table{display:block;overflow-x:auto;white-space:normal}}
+
+  /* Responsive bar charts: label above, bar and value below. No overlap on phones. */
+  figure.bars{margin:24px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  figure.bars .bar-row{margin:14px 0}
+  figure.bars .bar-label{font-size:15px;font-weight:600;color:#111111;margin:0 0 6px}
+  figure.bars .bar-line{display:flex;align-items:center;gap:12px}
+  figure.bars .bar-track{flex:1;background:#E5E5EA;border-radius:8px;height:22px;overflow:hidden}
+  figure.bars .bar-fill{display:block;height:100%;background:#2440E6;border-radius:8px}
+  figure.bars .bar-fill.dark{background:#111111}
+  figure.bars .bar-val{min-width:52px;text-align:right;font-weight:700;color:#111111;font-size:15px}
+  figure.bars figcaption{font-size:13px;color:#111111;margin-top:10px}
+  @media (max-width:560px){figure.bars{padding:14px}}
 </style>
 </head>
 <body>
@@ -184,16 +196,12 @@ footer{padding:30px 0 70px;font-size:13px;color:#111111}
 <h2 id="s3"><span class="n">3</span>Mērīšana un personalizācija vada</h2>
 <h3>Ko saka dati</h3>
 <p>Nielsen 2025. gada globālā mārketinga aptauja atklāja, ka <strong>59% mārketinga speciālistu</strong> uzskata AI vadītu personalizāciju un optimizāciju par visietekmīgāko tendenci, un <strong>80% uzņēmumu</strong> izmanto AI nozīmīgi mērīšanā. Ieviešana ir nevienmērīga pa reģioniem.</p>
-<figure>
-  <svg viewBox="0 0 640 210" role="img" aria-label="Bar chart: share of companies using AI in measurement. Ziemeļamerika 85%, Latīņamerika 85%, Āzija un Klusais okeāns 84%, Eiropa 65%.">
-    <g font-family="Poppins,sans-serif" font-size="14" fill="#111111">
-      <text x="0" y="36">Ziemeļamerika</text><rect x="140" y="18" width="425" height="26" rx="6" fill="#2440E6"/><text x="573" y="37" font-weight="600">85%</text>
-      <text x="0" y="82">Latīņamerika</text><rect x="140" y="64" width="425" height="26" rx="6" fill="#2440E6"/><text x="573" y="83" font-weight="600">85%</text>
-      <text x="0" y="128">Āzija un Klusais okeāns</text><rect x="140" y="110" width="420" height="26" rx="6" fill="#2440E6"/><text x="568" y="129" font-weight="600">84%</text>
-      <text x="0" y="174">Eiropa</text><rect x="140" y="156" width="325" height="26" rx="6" fill="#111111"/><text x="473" y="175" font-weight="600">65%</text>
-    </g>
-  </svg>
-  <figcaption>Uzņēmumi, kas mērījumos izmanto AI būtiski vai plaši, pēc reģiona. Avots: Nielsen 2025. gada globālā mārketinga aptauja.</figcaption>
+<figure class="bars" aria-label="Diagramma: uzņēmumu īpatsvars, kas mērījumos izmanto AI. Ziemeļamerika 85%, Latīņamerika 85%, Āzija un Klusais okeāns 84%, Eiropa 65%.">
+<div class="bar-row"><p class="bar-label">Ziemeļamerika</p><div class="bar-line"><div class="bar-track"><span class="bar-fill" style="width:85%"></span></div><span class="bar-val">85%</span></div></div>
+<div class="bar-row"><p class="bar-label">Latīņamerika</p><div class="bar-line"><div class="bar-track"><span class="bar-fill" style="width:85%"></span></div><span class="bar-val">85%</span></div></div>
+<div class="bar-row"><p class="bar-label">Āzija un Klusais okeāns</p><div class="bar-line"><div class="bar-track"><span class="bar-fill" style="width:84%"></span></div><span class="bar-val">84%</span></div></div>
+<div class="bar-row"><p class="bar-label">Eiropa</p><div class="bar-line"><div class="bar-track"><span class="bar-fill dark" style="width:65%"></span></div><span class="bar-val">65%</span></div></div>
+<figcaption>Uzņēmumi, kas mērījumos izmanto AI būtiski vai plaši, pēc reģiona. Avots: Nielsen 2025. gada globālā mārketinga aptauja.</figcaption>
 </figure>
 <h3>Kāpēc tas ir svarīgi</h3>
 <p>Mērīšana ir klusais lietošanas gadījums. Tā ir mazāk redzama nekā saturs, bet tur AI atrod modeļus lielos datu apjomos un saista izdevumus ar rezultātiem. Eiropas zemākā ieviešana (65%) atbilst Nielsen piezīmei, ka 42% mārketinga speciālistu jūt spiedienu no privātuma noteikumiem un atteikšanās no sīkdatnēm.</p>
@@ -212,17 +220,13 @@ footer{padding:30px 0 70px;font-size:13px;color:#111111}
 <h2 id="s4"><span class="n">4</span>Meklēšana iet uz rezultātiem bez klikšķiem</h2>
 <h3>Ko saka dati</h3>
 <p>Ahrefs salīdzināja 2023. gada decembri ar 2025. gada decembri un atklāja, ka AI pārskati korelē ar <strong>58% zemāku klikšķu īpatsvaru</strong> lapai, kas ir pirmajā vietā. Atsevišķs randomizēts lauka eksperiments (Agarwal un Sen, SSRN, 2026. gada aprīlis) izmēra <strong>par 38% mazāk organisko klikšķu</strong>, kur parādījās AI pārskats, un meklējumi bez klikšķiem pieauga no 54% līdz 72%.</p>
-<figure>
-  <svg viewBox="0 0 640 250" role="img" aria-label="Diagramma: CTR kritums, ko izraisa AI pārskati pēc vietas rezultātos. 1. vieta: 58%, 2.: 50,8%, 3.: 46,4%, 4.: 38,8%, 5.: 32,6%.">
-    <g font-family="Poppins,sans-serif" font-size="14" fill="#111111">
-      <text x="0" y="34">1</text><rect x="90" y="16" width="348" height="26" rx="6" fill="#2440E6"/><text x="446" y="35" font-weight="600">-58%</text>
-      <text x="0" y="80">2</text><rect x="90" y="62" width="305" height="26" rx="6" fill="#2440E6"/><text x="403" y="81" font-weight="600">-50.8%</text>
-      <text x="0" y="126">3</text><rect x="90" y="108" width="278" height="26" rx="6" fill="#2440E6"/><text x="376" y="127" font-weight="600">-46.4%</text>
-      <text x="0" y="172">4</text><rect x="90" y="154" width="233" height="26" rx="6" fill="#111111"/><text x="331" y="173" font-weight="600">-38.8%</text>
-      <text x="0" y="218">5</text><rect x="90" y="200" width="196" height="26" rx="6" fill="#111111"/><text x="294" y="219" font-weight="600">-32.6%</text>
-    </g>
-  </svg>
-  <figcaption>Aprēķinātais organiskā CTR kritums, kad rezultātos ir AI pārskats. Avots: Ahrefs, 2026. gada februāra atjauninājums.</figcaption>
+<figure class="bars" aria-label="Diagramma: CTR kritums, ko izraisa AI pārskati pēc vietas rezultātos. 1. vieta: 58%, 2.: 50,8%, 3.: 46,4%, 4.: 38,8%, 5.: 32,6%.">
+<div class="bar-row"><p class="bar-label">1. vieta</p><div class="bar-line"><div class="bar-track"><span class="bar-fill" style="width:58%"></span></div><span class="bar-val">58%</span></div></div>
+<div class="bar-row"><p class="bar-label">2. vieta</p><div class="bar-line"><div class="bar-track"><span class="bar-fill" style="width:50.8%"></span></div><span class="bar-val">50.8%</span></div></div>
+<div class="bar-row"><p class="bar-label">3. vieta</p><div class="bar-line"><div class="bar-track"><span class="bar-fill" style="width:46.4%"></span></div><span class="bar-val">46.4%</span></div></div>
+<div class="bar-row"><p class="bar-label">4. vieta</p><div class="bar-line"><div class="bar-track"><span class="bar-fill dark" style="width:38.8%"></span></div><span class="bar-val">38.8%</span></div></div>
+<div class="bar-row"><p class="bar-label">5. vieta</p><div class="bar-line"><div class="bar-track"><span class="bar-fill dark" style="width:32.6%"></span></div><span class="bar-val">32.6%</span></div></div>
+<figcaption>Aprēķinātais organiskā CTR kritums, kad rezultātos ir AI pārskats. Avots: Ahrefs, 2026. gada februāra atjauninājums.</figcaption>
 </figure>
 <h3>Kāpēc tas ir svarīgi</h3>
 <p>Pirmā vieta vairs nav tik vērtīga. Redzamība tagad ietver citēšanu AI atbildēs, un HubSpot ziņo, ka SEO atjaunināšana šīm izmaiņām ir galvenā tendence (41% mārketinga speciālistu).</p>
