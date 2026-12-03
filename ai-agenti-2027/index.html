@@ -74,7 +74,8 @@
   .btotal .kdep { margin:36px 0 36px; color:#FFFFFF; font-size:.95rem; line-height:1.6; max-width:40ch; }
   .kpay .btn { margin:0; padding:11px 22px; font-size:.92rem; }
   .btotal .kinv { margin-bottom:0; }
-  .btotal .kinv { font-size:1.4rem; font-weight:800; color:#8BE06A; margin:10px 0 0; }
+  .nw { white-space:nowrap; }
+  .btotal .kinv { font-size:clamp(1.05rem,4.2vw,1.4rem); line-height:1.35; font-weight:800; color:#8BE06A; margin:10px 0 0; }
   .btotal .bnote { font-size:.9rem; margin:6px 0 0; color:#FFFFFF; }
   .bonus { font-size:.92rem; color:var(--muted); margin:18px 0 0; padding-top:12px; border-top:1px solid var(--line); }
   .cta { background:var(--ink); color:#FFFFFF; border-radius:18px; padding:26px; margin:36px 0 0; text-align:center; }
@@ -159,7 +160,7 @@
   <p class="sub"><span class="hl">Izdari darbu ātrāk, atstāj sev laiku radošumam.</span></p>
 
   <div class="price">
-    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> 89 € <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
+    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> <span class="nw">89 €</span> <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
     <p class="later" style="margin-top:6px">Īpašā cena līdz 27. decembrim.</p>
     <p class="later" style="margin:18px 0 14px"><b>Rezervē īpašo cenu:</b> samaksa 50% jau šodien – 44,50 €.</p>
     <a class="btn" id="applyTop" aria-disabled="true" style="margin:4px 0 14px">Rezervēt vietu · 44,50 €</a>
@@ -262,7 +263,7 @@
     <p>+ 4 bonusi (4 × 29 €): <s>116 €</s></p>
     <p class="bzero">Kopējā vērtība: 413 €</p>
     <p class="bnote">Bonusi tev: 0 €</p>
-    <p class="kinv">Tava investīcija savā izglītībā: 89 €</p>
+    <p class="kinv">Tava investīcija savā izglītībā: <span class="nw">89 €</span></p>
     <div class="kpay">
       <a class="btn" id="applyFull" aria-disabled="true">Samaksāt 89 €</a>
       <p class="kdep">Nevari izlemt? Samaksā depozītu 44,50 €, lai paturētu īpašo cenu.</p>
