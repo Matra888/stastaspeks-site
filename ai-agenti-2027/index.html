@@ -78,10 +78,11 @@
   .bonus { font-size:.92rem; color:var(--muted); margin:18px 0 0; padding-top:12px; border-top:1px solid var(--line); }
   .cta { background:var(--ink); color:#FFFFFF; border-radius:18px; padding:26px; margin:36px 0 0; text-align:center; }
   .cta p { margin:0 0 16px; color:#FFFFFF; }
-  .btn { display:inline-block; text-decoration:none; font-weight:800; font-size:1.05rem; color:#111111; padding:16px 34px; border-radius:16px; border:2px solid #111111; cursor:pointer; font-family:inherit; background:linear-gradient(180deg,#FFF09A 0%,#FFE14D 55%,#F5CF2A 100%); box-shadow:inset 0 2px 0 rgba(255,255,255,.7), inset 0 -3px 0 rgba(0,0,0,.08), 0 6px 0 #111111, 0 14px 22px rgba(0,0,0,.22); transition:transform .08s ease, box-shadow .08s ease; }
-  .btn:hover { transform:translateY(-2px); box-shadow:inset 0 2px 0 rgba(255,255,255,.7), inset 0 -3px 0 rgba(0,0,0,.08), 0 8px 0 #111111, 0 18px 26px rgba(0,0,0,.24); }
-  .btn:active { transform:translateY(5px); box-shadow:inset 0 2px 0 rgba(255,255,255,.4), 0 1px 0 #111111, 0 4px 8px rgba(0,0,0,.2); }
-  .btn[aria-disabled="true"] { background:linear-gradient(180deg,#F2F2F2 0%,#E0E0E0 100%); color:#555555; border-color:#8A8A8A; box-shadow:inset 0 2px 0 rgba(255,255,255,.8), 0 6px 0 #8A8A8A, 0 12px 18px rgba(0,0,0,.15); pointer-events:none; }
+  .btn { display:inline-block; text-decoration:none; font-weight:700; font-size:1rem; letter-spacing:.01em; color:#FFFFFF; padding:15px 32px; border-radius:12px; border:0; cursor:pointer; font-family:inherit; background:#0F4D3A; box-shadow:0 3px 0 #072A20, 0 10px 18px rgba(7,42,32,.22); transition:transform .1s ease, box-shadow .1s ease, background .1s ease; }
+  .btn:hover { background:#135C46; transform:translateY(-1px); box-shadow:0 4px 0 #072A20, 0 12px 20px rgba(7,42,32,.25); }
+  .btn:active { transform:translateY(2px); box-shadow:0 1px 0 #072A20, 0 4px 8px rgba(7,42,32,.2); }
+  .btn:focus-visible { outline:3px solid #FFE14D; outline-offset:3px; }
+  .btn[aria-disabled="true"] { background:#D9D9D9; color:#555555; box-shadow:0 3px 0 #A6A6A6; pointer-events:none; }
   .kgain { margin:28px 0 0; }
   .kgain h2 { margin:0 0 16px; }
   .kitem { display:flex; gap:16px; align-items:flex-start; background:#FAF8F3; border-radius:18px; padding:18px 20px; margin:0 0 12px; }
