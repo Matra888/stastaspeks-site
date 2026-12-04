@@ -309,7 +309,7 @@
     if (!url) return;
     ids.forEach(id => { const a = document.getElementById(id); a.href = url; a.removeAttribute('aria-disabled'); });
   }
-  enable(['applyBtn', 'applyTop', 'applyDep'], DEPOSIT_URL);
+  enable(['applyTop', 'applyDep'], DEPOSIT_URL);
   enable(['applyFull'], FULL_URL);
   if (Date.now() >= DEADLINE) {
     ['applyTop', 'applyFull', 'applyDep'].forEach(id => { const a = document.getElementById(id); a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = 'Īpašā cena beigusies'; });
