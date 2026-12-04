@@ -3,10 +3,39 @@
   "format": "ig_carousel",
   "slides": [
     {
-      "type": "dark",
+      "type": "title",
       "headline": "5 Claude skill, kas palīdz izveidot mājaslapu, kas pārdod.",
-      "accent": "/impeccable  /taste-skill  /ui-ux-pro-max  /marketing-skills  /cro",
-      "body": "Skaists dizains un konversija vienā lapā."
+      "headlineSize": 84
+    },
+    {
+      "type": "dark",
+      "headline": "/impeccable",
+      "accent": "Tīrs frontend dizains, izvairās no vispārīga AI izskata.",
+      "body": ""
+    },
+    {
+      "type": "dark",
+      "headline": "/taste-skill",
+      "accent": "Premium dizains un oriģinālas landing lapas.",
+      "body": ""
+    },
+    {
+      "type": "dark",
+      "headline": "/ui-ux-pro-max",
+      "accent": "Dizaina sistēma, krāsas, fonti un pārdomāta navigācija.",
+      "body": ""
+    },
+    {
+      "type": "dark",
+      "headline": "/marketing-skills",
+      "accent": "Pozicionēšana, pārdošanas teksts un klientu psiholoģija.",
+      "body": ""
+    },
+    {
+      "type": "dark",
+      "headline": "/cro",
+      "accent": "Lapas pārbaude konversijai: CTA pogas un uzticamības elementi.",
+      "body": ""
     }
   ]
 }
