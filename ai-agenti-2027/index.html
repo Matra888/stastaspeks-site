@@ -83,7 +83,7 @@
   .btn { display:inline-block; text-decoration:none; font-weight:700; font-size:1rem; letter-spacing:.01em; color:#FFFFFF; padding:15px 32px; border-radius:12px; border:0; cursor:pointer; font-family:inherit; background:#0F4D3A; box-shadow:0 3px 0 #072A20, 0 10px 18px rgba(7,42,32,.22); transition:transform .1s ease, box-shadow .1s ease, background .1s ease; }
   .btn:hover { background:#135C46; transform:translateY(-1px); box-shadow:0 4px 0 #072A20, 0 12px 20px rgba(7,42,32,.25); }
   .btn:active { transform:translateY(2px); box-shadow:0 1px 0 #072A20, 0 4px 8px rgba(7,42,32,.2); }
-  .btn:focus-visible { outline:3px solid #FFE14D; outline-offset:3px; }
+  .btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #111111; outline-offset:3px; }
   .btotal .btn { background:#FFFFFF; color:#111111; box-shadow:0 3px 0 #9A9A9A, 0 10px 18px rgba(0,0,0,.3); }
   .btotal .btn:hover { background:#F2F2F2; }
   .btn[aria-disabled="true"] { background:#D9D9D9; color:#555555; box-shadow:0 3px 0 #A6A6A6; pointer-events:none; }
@@ -162,8 +162,9 @@
   <div class="price">
     <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> <span class="nw">89 €</span> <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
     <p class="later" style="margin-top:6px">Īpašā cena līdz 27. decembrim.</p>
+    <p class="later" style="margin:0 0 6px">Nepieciešams Claude Pro plāns (maksa atsevišķi).</p>
     <p class="later" style="margin:18px 0 14px"><b>Rezervē īpašo cenu:</b> samaksa 50% jau šodien – 44,50 €.</p>
-    <a class="btn" id="applyTop" aria-disabled="true" style="margin:4px 0 14px">Rezervēt vietu · 44,50 €</a>
+    <a class="btn" id="applyTop" href="https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b" style="margin:4px 0 14px">Rezervēt vietu · 44,50 €</a>
     <div class="deadline" data-deadline><p class="dl-t">Beidzas 27. decembrī, plkst. 23.59 (Rīgas laiks)</p><div class="split" data-split></div></div>
   </div>
 
@@ -183,7 +184,7 @@
 
   <section class="bonusw" aria-labelledby="bonusTitle">
     <p class="beyebrow">🎁 Bonuss</p>
-    <h2 id="bonusTitle">4 pieprasītas prasmes</h2>
+    <h2 id="bonusTitle">Bonusi: 3 prasmes un AI aģents klientu meklēšanai</h2>
     <p class="bsub">ko novērtē mārketinga un pārdošanas profesionāļi</p>
     <div class="bgrid">
       <div class="bcard"><span class="btag">Bonuss 1</span><h3>Anti-MI rakstīšanas prasme</h3><p>Teksti, kas skan dabiski, nevis kā mašīna.</p><div class="bprice"><s>29 €</s><b>0 €</b></div></div>
@@ -193,8 +194,7 @@
   </section>
 
   <div class="cta">
-    <a class="btn" id="applyBtn" aria-disabled="true">Rezervēt vietu · 44,50 €</a>
-    <p style="margin:14px 0 0;font-weight:700">Vietu skaits ir ierobežots: maksimums 30 dalībnieki.</p>
+    <p style="margin:0;font-weight:700">Vietu skaits ir ierobežots: maksimums 30 dalībnieki.</p>
   </div>
 
 
@@ -265,9 +265,9 @@
     <p class="bnote">Bonusi tev: 0 €</p>
     <p class="kinv">Tava investīcija savā izglītībā: <span class="nw">89 €</span></p>
     <div class="kpay">
-      <a class="btn" id="applyFull" aria-disabled="true">Samaksāt 89 €</a>
-      <p class="kdep">Nevari izlemt? Samaksā depozītu 44,50 €, lai paturētu īpašo cenu.</p>
-      <a class="btn" id="applyDep" aria-disabled="true">Rezervēt ar depozītu · 44,50 €</a>
+      <a class="btn" id="applyFull" href="https://buy.stripe.com/6oUbJ12qYajX9EZe1ves00c">Samaksāt 89 €</a>
+      <p class="kdep">Nevari izlemt? Samaksā depozītu 44,50 €, lai paturētu īpašo cenu. Atlikumu 44,50 € samaksā janvārī.</p>
+      <a class="btn" id="applyDep" href="https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b">Rezervēt ar depozītu · 44,50 €</a>
     </div>
   </div>
 
@@ -311,6 +311,9 @@
   }
   enable(['applyBtn', 'applyTop', 'applyDep'], DEPOSIT_URL);
   enable(['applyFull'], FULL_URL);
+  if (Date.now() >= DEADLINE) {
+    ['applyTop', 'applyFull', 'applyDep'].forEach(id => { const a = document.getElementById(id); a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = 'Īpašā cena beigusies'; });
+  }
 </script>
 </body>
 </html>
