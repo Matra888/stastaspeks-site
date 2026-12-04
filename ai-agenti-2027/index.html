@@ -311,11 +311,6 @@
   }
   enable(['applyBtn', 'applyTop', 'applyDep'], DEPOSIT_URL);
   enable(['applyFull'], FULL_URL);
-  document.getElementById('copyBtn').addEventListener('click', async () => {
-    const input = document.getElementById('refLink');
-    try { await navigator.clipboard.writeText(input.value); document.getElementById('copyBtn').textContent = 'Nokopēts ✓'; }
-    catch (e) { input.focus(); input.select(); }
-  });
 </script>
 </body>
 </html>
