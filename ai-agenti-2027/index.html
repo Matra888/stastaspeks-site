@@ -160,7 +160,7 @@
   <p class="sub"><span class="hl">Izdari darbu ātrāk, atstāj sev laiku radošumam.</span></p>
 
   <div class="price">
-    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> <span class="nw">89 €</span> <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
+    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> <span class="nw" id="heroPrice">89 €</span> <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
     <p class="later" style="margin-top:6px">Īpašā cena līdz 27. decembrim.</p>
     <p class="later" style="margin:0 0 6px">Nepieciešams Claude Pro plāns (maksa atsevišķi).</p>
     <p class="later" style="margin:18px 0 14px"><b>Rezervē īpašo cenu:</b> samaksa 50% jau šodien – 44,50 €.</p>
@@ -235,7 +235,6 @@
       <span class="wkn">4. nedēļa · Bonuss</span>
       <h3>AI aģents, kas atrod tev jaunus klientus</h3>
       <p>Vispirms izveidosim pirkšanas simulatoru, kas prognozēs, kurš, kāpēc un par kādu cenu visticamāk pirks tavu produktu vai pakalpojumu. Pēc tam izveidosim ChatGPT aģentu, kas atradīs konkrētus potenciālos B2B klientus, kurus uzrunāt.</p>
-      <p><b>Interesanti un praktiski noderīgi rezultāti garantēti!</b></p>
       <div class="evs">
         <span class="ev"><b>Otrd., 26. jan</b> Video lekcija ar uzdevumiem</span>
       </div>
@@ -263,7 +262,7 @@
     <p>+ 4 bonusi (4 × 29 €): <s>116 €</s></p>
     <p class="bzero">Kopējā vērtība: 413 €</p>
     <p class="bnote">Bonusi tev: 0 €</p>
-    <p class="kinv">Tava investīcija savā izglītībā: <span class="nw">89 €</span></p>
+    <p class="kinv">Tava investīcija savā izglītībā: <span class="nw" id="invPrice">89 €</span></p>
     <div class="kpay">
       <a class="btn" id="applyFull" href="https://buy.stripe.com/6oUbJ12qYajX9EZe1ves00c">Samaksāt 89 €</a>
       <p class="kdep">Nevari izlemt? Samaksā depozītu 44,50 €, lai paturētu īpašo cenu. Atlikumu 44,50 € samaksā janvārī.</p>
@@ -312,7 +311,10 @@
   enable(['applyTop', 'applyDep'], DEPOSIT_URL);
   enable(['applyFull'], FULL_URL);
   if (Date.now() >= DEADLINE) {
-    ['applyTop', 'applyFull', 'applyDep'].forEach(id => { const a = document.getElementById(id); a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = 'Īpašā cena beigusies'; });
+    ['applyTop', 'applyFull', 'applyDep'].forEach(id => { const a = document.getElementById(id); a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = 'Cena no 28. decembra: 178 €'; });
+    document.getElementById('heroPrice').textContent = '178 €';
+    document.getElementById('invPrice').textContent = '178 €';
+    document.querySelectorAll('.later').forEach(el => { if (/Īpašā cena|Rezervē īpašo cenu/.test(el.textContent)) el.hidden = true; });
   }
 </script>
 </body>
