@@ -14,12 +14,12 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-  :root { --ink:#111111; --muted:#333333; --line:#D2D2D7; --panel:#F5F5F7; --brand:#2440E6; --pop:#D61F69; --ok:#128C4A; }
+  :root { --ink:#111111; --muted:#333333; --line:#D2D2D7; --panel:#F5F5F7; --ok:#0B7A3E; }
   * { box-sizing:border-box; }
   body { margin:0; background:#FFFFFF; color:var(--ink); font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; line-height:1.6; }
   a { color:var(--ink); }
   main { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
-  .badge { display:inline-block; background:var(--pop); color:#FFFFFF; font-weight:700; font-size:.85rem; padding:6px 14px; border-radius:999px; margin:0 0 16px; }
+  .badge { display:inline-block; background:#111111; color:#FFFFFF; font-weight:700; font-size:.85rem; padding:6px 14px; border-radius:999px; margin:0 0 16px; }
   h1 { font-size:clamp(1.8rem,5.5vw,2.4rem); line-height:1.15; margin:0 0 10px; letter-spacing:-0.02em; }
   .sub { font-size:1.15rem; color:var(--muted); margin:0 0 24px; }
   .hl { background:#FFE14D; color:#111111; font-weight:700; padding:4px 12px; border-radius:10px; display:inline-block; }
@@ -27,7 +27,7 @@
   .price .now { font-size:2.2rem; font-weight:800; color:var(--ok); line-height:1; }
   .price .later { color:var(--muted); margin:8px 0 0; }
   .price .later b { color:var(--ink); }
-  .fomo { background:var(--pop); color:#FFFFFF; font-size:.8rem; border-radius:999px; padding:4px 10px; vertical-align:middle; font-weight:700; }
+  .fomo { background:#FFE14D; color:#111111; font-size:.8rem; border-radius:999px; padding:4px 10px; vertical-align:middle; font-weight:700; }
   .price .off { background:var(--ok); color:#FFFFFF; font-size:.85rem; border-radius:999px; padding:4px 10px; vertical-align:middle; }
   .deadline { margin:16px 0 0; }
   .deadline .dl-t { margin:0; color:var(--muted); font-size:.95rem; font-weight:600; }
@@ -43,7 +43,7 @@
   .cols { display:grid; grid-template-columns:1fr; gap:14px; }
   .box { border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
   .box.win { border-color:var(--ok); }
-  .box.lose { border-color:var(--pop); }
+  .box.lose { border-color:#111111; }
   .box h3 { margin:0 0 10px; font-size:1.05rem; }
   .box ul { margin:0; padding-left:20px; }
   .box li { margin:0 0 8px; }
@@ -58,8 +58,8 @@
   .bonusw h2 { margin:0 0 16px; }
   .bgrid { display:grid; grid-template-columns:1fr; gap:18px; }
   @media (min-width:720px) { .bgrid { grid-template-columns:repeat(3,1fr); } }
-  .bcard { position:relative; background:#FFFFFF; border:2px solid #111111; border-radius:16px; padding:18px 18px 16px; box-shadow:0 4px 0 #111111, 0 12px 0 #FFE14D, 0 20px 28px rgba(0,0,0,.18); transform:perspective(700px) rotateX(3deg); transition:transform .2s ease; }
-  .bcard:hover { transform:perspective(700px) rotateX(0deg) translateY(-4px); }
+  .bcard { position:relative; background:#FFFFFF; border:2px solid #111111; border-radius:16px; padding:18px 18px 16px; box-shadow:0 4px 0 #111111, 0 12px 0 #FFE14D, 0 20px 28px rgba(0,0,0,.18); transition:transform .2s ease; }
+  .bcard:hover { transform:translateY(-2px); }
   .btag { display:inline-block; background:#FFE14D; color:#111111; font-weight:700; font-size:.8rem; border-radius:999px; padding:3px 10px; margin-bottom:10px; }
   .bcard h3 { margin:0 0 6px; font-size:1.05rem; }
   .bcard p { margin:0 0 12px; font-size:.95rem; line-height:1.4; }
@@ -171,7 +171,7 @@
   <section class="kgain" aria-labelledby="kgainTitle">
     <h2 id="kgainTitle">Ko tu iegūsi</h2>
       <div class="kitem"><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#8BC34A" stroke-width="2.4"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Gatavus AI aģentus darbam</h3><p>Tu uzbūvē aģentus, kas dara tavus atkārtotos mārketinga uzdevumus.</p></div></div>
-      <div class="kitem"><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#8BC34A" stroke-width="2.4"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Ātrāk padarītu darbu</h3><p>Uzdevumi, kas aizņēma stundas, tiek izdarīti īsākā laikā.</p></div></div>
+      <div class="kitem"><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#8BC34A" stroke-width="2.4"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Darbs paveikts ātrāk</h3><p>Uzdevumi, kas aizņēma stundas, tiek izdarīti īsākā laikā.</p></div></div>
       <div class="kitem"><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#8BC34A" stroke-width="2.4"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Laiku radošumam</h3><p>Atbrīvotais laiks paliek idejām, kampaņām un stratēģijai.</p></div></div>
   </section>
 
@@ -279,7 +279,7 @@
 
   <h2>Biežākie jautājumi</h2>
   <details><summary>Vai jābūt programmētājam?</summary><p>Nē. Kurss ir mārketingam, nevis programmēšanai.</p></details>
-  <details><summary>Vai ieraksti ir pieejami pēc nodarbības?</summary><p>Jā, skaties, kad tev der.</p></details>
+  <details><summary>Vai ieraksti ir pieejami pēc nodarbības?</summary><p>Jā. Pieeja ierakstiem 2 mēnešus, skaties, kad tev der.</p></details>
   <details><summary>Cik laika jāvelta?</summary><p>Ap divām stundām nedēļā, ieskaitot video un uzdevumu.</p></details>
   <details><summary>Kāds ChatGPT plāns vajadzīgs?</summary><p>Bonusa daļai ieteicama maksas versija.</p></details>
   <details><summary>Kāds Claude plāns vajadzīgs?</summary><p>Kursam nepieciešams Claude Pro plāns.</p></details>
