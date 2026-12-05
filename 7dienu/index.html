@@ -549,6 +549,11 @@
   const PAGE_URL = "https://stastaspeks.com/7dienu/";
 
   document.querySelectorAll(".payBtn").forEach(a => { a.href = PAYMENT_URL; });
+  document.querySelectorAll(".payBtn").forEach(a => {
+    a.addEventListener("click", () => {
+      if (window.fbq) window.fbq("track", "InitiateCheckout", { value: 59, currency: "EUR", content_name: "7 dienu Claude izaicinājums" });
+    });
+  });
 
   const shareInput = document.getElementById("shareLink");
   const copiedMsg = document.getElementById("copied");
