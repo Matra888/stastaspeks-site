@@ -89,6 +89,13 @@
   .btotal .btn:hover { background:#F2F2F2; }
   .btn[aria-disabled="true"] { background:#D9D9D9; color:#555555; box-shadow:0 3px 0 #A6A6A6; pointer-events:none; }
   .kgain { margin:28px 0 0; }
+  .vid { margin:22px 0 0; }
+  .vid-box { position:relative; width:100%; aspect-ratio:16/9; border-radius:16px; overflow:hidden; border:1px solid #111111; background:#111111; }
+  .vid-box img, .vid-box iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .vid-play { position:absolute; inset:0; margin:0; padding:0; border:0; background:transparent; cursor:pointer; }
+  .vid-play span { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:76px; height:54px; border-radius:14px; background:#FFE14D; box-shadow:0 3px 0 #111111; }
+  .vid-play span::after { content:""; position:absolute; left:30px; top:16px; border-left:16px solid #111111; border-top:11px solid transparent; border-bottom:11px solid transparent; }
+  .vid-play:focus-visible { outline:3px solid #FFE14D; outline-offset:-6px; }
   .herolink { margin:18px 0 0; font-weight:700; }
   .herolink a { color:#0F4D3A; text-decoration:underline; text-underline-offset:3px; }
   #cena { scroll-margin-top:24px; }
@@ -201,6 +208,13 @@
   <p class="sub"><span class="hl">Izdari darbu ātrāk, atstāj sev laiku radošumam.</span></p>
 
   <p class="herolink"><a href="#cena">Skatīt cenu ↓</a></p>
+
+  <div class="vid">
+    <div class="vid-box" id="vidBox">
+      <img src="https://i.ytimg.com/vi/OoZjcdfa6pQ/hqdefault.jpg" alt="Kursa video priekšskatījums" loading="lazy">
+      <button class="vid-play" type="button" aria-label="Atskaņot video"><span></span></button>
+    </div>
+  </div>
 
   <section class="kgain" aria-labelledby="kgainTitle">
     <h2 id="kgainTitle">Ātrāk paveiktu darbu</h2>
@@ -396,6 +410,16 @@
         `<div class="unit${i === 3 ? " live" : ""}"><div>${pad(v).split("").map(c => `<span class="flap">${c}</span>`).join("")}</div><small>${label}</small></div>`).join("");
     });
   }
+  document.querySelector('#vidBox .vid-play').addEventListener('click', function () {
+    const box = document.getElementById('vidBox');
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/OoZjcdfa6pQ?autoplay=1&rel=0';
+    f.title = 'Kursa video';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    box.innerHTML = '';
+    box.appendChild(f);
+  });
   tickDeadline();
   setInterval(tickDeadline, 1000);
   const DEPOSIT_URL = "https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b"; // 44,50 € rezervācija
