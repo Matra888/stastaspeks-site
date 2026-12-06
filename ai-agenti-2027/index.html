@@ -127,6 +127,14 @@
   .sem-amt { font-size:2.4rem; font-weight:800; color:#FFFFFF; line-height:1; }
   .sem-amt span { font-size:1rem; font-weight:600; color:#BFE3CF; margin-left:4px; }
   .sem-pay { margin:8px 0 0; color:#FFFFFF; font-size:.92rem; line-height:1.5; }
+  .sem-rev { margin:24px 0 0; }
+  .sem-rev-lbl { margin:0 0 12px; color:#BFE3CF; font-size:.82rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+  .sem-rev-grid { display:grid; gap:12px; }
+  @media (min-width:640px) { .sem-rev-grid { grid-template-columns:1fr 1fr; } }
+  .sem-q { background:#FFFFFF; color:#111111; border-radius:16px; padding:18px 18px 16px; margin:0; }
+  .sem-q p { margin:0 0 12px; line-height:1.5; font-size:.97rem; }
+  .sem-q footer { font-size:.88rem; color:#333333; }
+  .sem-q footer strong { color:#111111; }
   .sem-btn { display:inline-block; background:#FFFFFF; color:#111111; font-weight:800; text-decoration:none; border-radius:12px; padding:12px 24px; font-size:.95rem; box-shadow:0 3px 0 #072A20; }
   .sem-btn:focus-visible { outline:3px solid #FFE14D; outline-offset:3px; }
   .sem-guar { display:flex; gap:14px; align-items:flex-start; background:#FFE14D; color:#111111; border-radius:16px; padding:18px 18px; margin:24px 0 0; }
@@ -324,6 +332,20 @@
         <p>Ja pēc apmācības ieviesi vismaz 2 sistēmas un 3 dienu laikā neredzi laika ietaupījumu, atmaksājam pilnu summu. Nosacījums: parādi ieviestās sistēmas.</p>
       </div>
     </div>
+
+    <section class="sem-rev" aria-label="Atsauksmes">
+      <p class="sem-rev-lbl">No mūsu Claude darbnīcām</p>
+      <div class="sem-rev-grid">
+        <figure class="sem-q">
+          <p>„Visvairāk noderēja dizaina sistēma. Agrāk stundām ilgi bīdīju elementus šurpu turpu, bet tagad prezentācijas un vizuāļi sociālajiem tīkliem top minūšu laikā.“</p>
+          <footer><strong>Zane Karele</strong>, karjeras konsultante</footer>
+        </figure>
+        <figure class="sem-q">
+          <p>„Noteikti ieteiktu šo darbnīcu draugiem un kolēģiem. Man bija noderīgas vairākas lietas, gan Claude paplašinājumi, gan kopumā workflow un iespējas, kuras var izmantot AI rīkā.“</p>
+          <footer><strong>Santa</strong></footer>
+        </figure>
+      </div>
+    </section>
 
     <div class="sem-ben">
       <div class="sem-card">
