@@ -119,11 +119,14 @@
   .sem-eye { display:inline-block; margin:0 0 10px; background:#FFE14D; color:#111111; font-weight:800; font-size:.78rem; letter-spacing:.06em; text-transform:uppercase; border-radius:999px; padding:4px 12px; }
   .sem h2 { margin:0 0 8px; font-size:1.4rem; line-height:1.25; color:#FFFFFF; }
   .sem-sub { margin:0 0 16px; color:#FFFFFF; line-height:1.5; }
-  .sem-chips { list-style:none; margin:0 0 18px; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
-  .sem-chips li { background:#FFE14D; color:#111111; font-size:.88rem; font-weight:700; border-radius:999px; padding:6px 12px; }
-  .sem-price { display:flex; flex-direction:column; gap:4px; margin:0 0 16px; }
-  .sem-amt { font-size:2.2rem; font-weight:800; color:#FFFFFF; line-height:1; }
-  .sem-pay { color:#FFFFFF; font-size:.95rem; }
+  .sem-info { margin:0 0 22px; border-top:1px solid rgba(255,255,255,.25); }
+  .sem-info div { display:grid; grid-template-columns:110px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid rgba(255,255,255,.25); }
+  .sem-info dt { color:#BFE3CF; font-size:.88rem; }
+  .sem-info dd { margin:0; color:#FFFFFF; font-weight:600; }
+  .sem-price { margin:0 0 20px; }
+  .sem-amt { font-size:2.4rem; font-weight:800; color:#FFFFFF; line-height:1; }
+  .sem-amt span { font-size:1rem; font-weight:600; color:#BFE3CF; margin-left:4px; }
+  .sem-pay { margin:8px 0 0; color:#FFFFFF; font-size:.92rem; line-height:1.5; }
   .sem-btn { display:inline-block; background:#FFFFFF; color:#111111; font-weight:800; text-decoration:none; border-radius:12px; padding:12px 24px; font-size:.95rem; box-shadow:0 3px 0 #072A20; }
   .sem-btn:focus-visible { outline:3px solid #FFE14D; outline-offset:3px; }
   .sem-guar { display:flex; gap:14px; align-items:flex-start; background:#FFE14D; color:#111111; border-radius:16px; padding:18px 18px; margin:24px 0 0; }
@@ -301,14 +304,17 @@
     <p class="sem-eye">Klātienes darbnīca</p>
     <h2 id="semTitle">AI mārketinga sistēmas tavam biznesam</h2>
     <p class="sem-sub">2 dienas, kurās uzbūvē savas sistēmas kopā ar mums. Mazām grupām, ar personīgu atgriezenisko saiti.</p>
-    <ul class="sem-chips">
-      <li>2 dienas</li>
-      <li>Laiks: 9.00–14.00</li>
-      <li>Kafijas pauze ar uzkodām iekļauta</li>
-      <li>StartupHouse Rīgā (vai cita vieta)</li>
-      <li>Datumi pēc pieteikšanās</li>
-    </ul>
-    <div class="sem-price"><span class="sem-amt">350 €</span><span class="sem-pay">Maksājums pēc datumu apstiprināšanas.</span></div>
+    <dl class="sem-info">
+      <div><dt>Ilgums</dt><dd>2 dienas</dd></div>
+      <div><dt>Laiks</dt><dd>9.00–14.00</dd></div>
+      <div><dt>Iekļauts</dt><dd>Kafijas pauze ar uzkodām</dd></div>
+      <div><dt>Vieta</dt><dd>StartupHouse Rīgā (vai cita vieta)</dd></div>
+      <div><dt>Datumi</dt><dd>Apstiprinām pēc pieteikšanās</dd></div>
+    </dl>
+    <div class="sem-price">
+      <div class="sem-amt">350 € <span>+ PVN</span></div>
+      <p class="sem-pay">Uzņēmumiem iespējams rēķins. Maksājums pēc datumu apstiprināšanas.</p>
+    </div>
     <a class="sem-btn" href="https://forms.gle/JwBiUV9SMy6qPB8A7" target="_blank" rel="noopener">Atstāt kontaktus</a>
 
     <div class="sem-guar">
