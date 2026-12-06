@@ -114,6 +114,27 @@
   .kfig { margin:32px 0 28px; }
   .kfig img { display:block; width:100%; max-width:560px; height:auto; border-radius:14px; border:1px solid #111111; }
   .kfig figcaption { font-size:.9rem; color:#333333; margin-top:14px; line-height:1.5; }
+  .sem { margin:32px 0 0; background:#0F4D3A; color:#FFFFFF; border-radius:20px; padding:26px 22px; }
+  .sem-eye { display:inline-block; margin:0 0 10px; background:#FFE14D; color:#111111; font-weight:800; font-size:.78rem; letter-spacing:.06em; text-transform:uppercase; border-radius:999px; padding:4px 12px; }
+  .sem h2 { margin:0 0 8px; font-size:1.4rem; line-height:1.25; color:#FFFFFF; }
+  .sem-sub { margin:0 0 16px; color:#FFFFFF; line-height:1.5; }
+  .sem-chips { list-style:none; margin:0 0 18px; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+  .sem-chips li { background:#FFE14D; color:#111111; font-size:.88rem; font-weight:700; border-radius:999px; padding:6px 12px; }
+  .sem-price { display:flex; flex-direction:column; gap:4px; margin:0 0 16px; }
+  .sem-amt { font-size:2.2rem; font-weight:800; color:#FFFFFF; line-height:1; }
+  .sem-pay { color:#FFFFFF; font-size:.95rem; }
+  .sem-btn { display:inline-block; background:#FFFFFF; color:#111111; font-weight:800; text-decoration:none; border-radius:12px; padding:12px 24px; font-size:.95rem; box-shadow:0 3px 0 #072A20; }
+  .sem-btn:focus-visible { outline:3px solid #FFE14D; outline-offset:3px; }
+  .sem-guar { display:flex; gap:14px; align-items:flex-start; background:#FFE14D; color:#111111; border-radius:16px; padding:18px 18px; margin:24px 0 0; }
+  .sem-shield { flex:0 0 40px; height:40px; border-radius:50%; background:#111111; color:#FFE14D; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:1.1rem; }
+  .sem-guar h3 { margin:0 0 6px; font-size:1.05rem; color:#111111; }
+  .sem-guar p { margin:0; line-height:1.5; color:#111111; }
+  .sem-ben { display:grid; grid-template-columns:1fr; gap:12px; margin:16px 0 0; }
+  @media (min-width:640px) { .sem-ben { grid-template-columns:1fr 1fr; } }
+  .sem-card { background:#FFFFFF; color:#111111; border-radius:16px; padding:18px 18px; }
+  .sem-card h3 { margin:0 0 8px; font-size:1.05rem; color:#111111; }
+  .sem-card ul { margin:0; padding-left:18px; }
+  .sem-card li { margin:0 0 6px; line-height:1.45; color:#111111; }
   .team { background:#FFF3B0; border:2px solid #111111; border-radius:18px; padding:20px 22px; margin:28px 0 0; color:#111111; }
   .tbtn { display:inline-block; padding:12px 22px; border-radius:999px; border:2px solid #111111; background:#FFFFFF; color:#111111; font-weight:700; text-decoration:none; }
   .team h2 { margin:0 0 8px; font-size:1.15rem; }
@@ -269,6 +290,48 @@
       <a class="btn" id="applyDep" data-value="44.5" href="https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b">Rezervēt ar depozītu · 44,50 €</a>
     </div>
   </div>
+
+  <section class="sem" aria-labelledby="semTitle">
+    <p class="sem-eye">Klātienes intensīvs</p>
+    <h2 id="semTitle">AI mārketinga sistēmas tavam biznesam</h2>
+    <p class="sem-sub">2 dienas, kurās uzbūvē savas sistēmas kopā ar mums. Mazām grupām, ar personīgu atgriezenisko saiti.</p>
+    <ul class="sem-chips">
+      <li>2 dienas</li>
+      <li>9.00–14.00 katru dienu</li>
+      <li>Kafijas pauze ar uzkodām iekļauta</li>
+      <li>StartupHouse Rīgā (vai cita vieta)</li>
+      <li>Datumi pēc pieteikšanās</li>
+    </ul>
+    <div class="sem-price"><span class="sem-amt">350 €</span><span class="sem-pay">Maksājums pēc datumu apstiprināšanas.</span></div>
+    <a class="sem-btn" href="https://forms.gle/JwBiUV9SMy6qPB8A7" target="_blank" rel="noopener">Atstāt kontaktus</a>
+
+    <div class="sem-guar">
+      <div class="sem-shield" aria-hidden="true">✓</div>
+      <div>
+        <h3>3 dienu nauda atpakaļ</h3>
+        <p>Ja pēc apmācības ieviesi vismaz 2 sistēmas un 3 dienu laikā neredzi laika ietaupījumu, atmaksājam pilnu summu. Nosacījums: parādi ieviestās sistēmas.</p>
+      </div>
+    </div>
+
+    <div class="sem-ben">
+      <div class="sem-card">
+        <h3>Uzņēmējiem</h3>
+        <ul>
+          <li>Ietaupi stundas nedēļā katrā atkārtotā darbā.</li>
+          <li>Samazini ārpakalpojumu izmaksas.</li>
+          <li>Pārdod ar mazāku budžetu.</li>
+        </ul>
+      </div>
+      <div class="sem-card">
+        <h3>Profesionāļiem</h3>
+        <ul>
+          <li>Iegūsti prasmi, ko darba devēji meklē.</li>
+          <li>Gatavs portfolio ar sistēmām.</li>
+          <li>Palīdz ātrāk pieteikties darbam, kur vajadzīgs AI mārketings.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
   <div class="team">
     <h2>Vai nepieciešams apmācīt mārketinga komandu?</h2>
