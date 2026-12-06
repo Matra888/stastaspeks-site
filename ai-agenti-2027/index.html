@@ -134,6 +134,10 @@
   @media (min-width:640px) { .sem-ben { grid-template-columns:1fr 1fr; } }
   .sem-card { background:#FFFFFF; color:#111111; border-radius:16px; padding:18px 18px; }
   .sem-card h3 { margin:0 0 8px; font-size:1.05rem; color:#111111; }
+  .sck-list { list-style:none; margin:0; padding:0; }
+  .sck-list li { display:flex; gap:10px; align-items:flex-start; margin:0 0 10px; line-height:1.45; color:#111111; }
+  .sck-list li:last-child { margin-bottom:0; }
+  .sck { flex:0 0 22px; width:22px; height:22px; margin-top:1px; }
   .sem-card ul { margin:0; padding-left:18px; }
   .sem-card li { margin:0 0 6px; line-height:1.45; color:#111111; }
   .team { background:#FFF3B0; border:2px solid #111111; border-radius:18px; padding:20px 22px; margin:28px 0 0; color:#111111; }
@@ -318,19 +322,11 @@
     <div class="sem-ben">
       <div class="sem-card">
         <h3>Uzņēmējiem</h3>
-        <ul>
-          <li>Ietaupi stundas nedēļā katrā atkārtotā darbā.</li>
-          <li>Samazini ārpakalpojumu izmaksas.</li>
-          <li>Pārdod ar mazāku budžetu.</li>
-        </ul>
+        <ul class="sck-list"><li><svg class="sck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E6F4EA" stroke="#0F4D3A" stroke-width="1.6"/><path d="M7.5 12.5l3 3L16.5 9" fill="none" stroke="#0F4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ietaupi stundas nedēļā katrā atkārtotā darbā.</span></li><li><svg class="sck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E6F4EA" stroke="#0F4D3A" stroke-width="1.6"/><path d="M7.5 12.5l3 3L16.5 9" fill="none" stroke="#0F4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Samazini ārpakalpojumu izmaksas.</span></li><li><svg class="sck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E6F4EA" stroke="#0F4D3A" stroke-width="1.6"/><path d="M7.5 12.5l3 3L16.5 9" fill="none" stroke="#0F4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pārdod ar mazāku budžetu.</span></li></ul>
       </div>
       <div class="sem-card">
         <h3>Profesionāļiem</h3>
-        <ul>
-          <li>Iegūsti prasmi, ko darba devēji meklē.</li>
-          <li>Gatavs portfolio ar sistēmām.</li>
-          <li>Palīdz ātrāk pieteikties darbam, kur vajadzīgs AI mārketings.</li>
-        </ul>
+        <ul class="sck-list"><li><svg class="sck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E6F4EA" stroke="#0F4D3A" stroke-width="1.6"/><path d="M7.5 12.5l3 3L16.5 9" fill="none" stroke="#0F4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Iegūsti prasmi, ko darba devēji meklē.</span></li><li><svg class="sck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E6F4EA" stroke="#0F4D3A" stroke-width="1.6"/><path d="M7.5 12.5l3 3L16.5 9" fill="none" stroke="#0F4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gatavs portfolio ar sistēmām.</span></li><li><svg class="sck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E6F4EA" stroke="#0F4D3A" stroke-width="1.6"/><path d="M7.5 12.5l3 3L16.5 9" fill="none" stroke="#0F4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Palīdz ātrāk pieteikties darbam, kur vajadzīgs AI mārketings.</span></li></ul>
       </div>
     </div>
   </section>
