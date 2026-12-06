@@ -244,6 +244,18 @@
   .site-bar nav a{color:#111111;text-decoration:none;font-weight:600;padding:8px 13px;border-radius:999px}
   .site-bar nav a:hover{background:#F5F5F7}
   .site-bar select{font:inherit;font-weight:600;padding:8px 12px;border:1px solid #D2D2D7;border-radius:999px;background:#FFFFFF;color:#111111;cursor:pointer}
+  .nx { background:#0F4D3A; color:#FFFFFF; border-radius:24px; padding:28px 24px; }
+  .nx-eye { margin:0 0 8px; color:#BFE3CF; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+  .nx h2 { margin:0 0 22px; color:#FFFFFF; font-size:clamp(1.6rem,4.5vw,2.2rem); line-height:1.15; }
+  .nx-price { margin:0 0 4px; font-size:clamp(2.6rem,8vw,3.4rem); font-weight:800; line-height:1; color:#FFFFFF; }
+  .nx-price-note { margin:0 0 4px; color:#FFFFFF; font-weight:600; }
+  .nx-after { margin:0 0 24px; color:#BFE3CF; font-size:.92rem; }
+  .nx-facts { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:0 0 24px; }
+  .nx-fact { border:1px solid rgba(255,255,255,.3); border-radius:14px; padding:12px 10px; }
+  .nx-fact b { display:block; font-size:1.05rem; color:#FFFFFF; line-height:1.2; }
+  .nx-fact span { display:block; margin-top:4px; font-size:.78rem; color:#BFE3CF; line-height:1.3; }
+  .nx-btn { display:block; text-align:center; background:#FFFFFF; color:#111111; font-weight:800; text-decoration:none; border-radius:12px; padding:14px 24px; font-size:1rem; box-shadow:0 3px 0 #072A20; }
+  @media (max-width:520px) { .nx-facts { grid-template-columns:1fr; } }
 </style>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -361,14 +373,18 @@
   </section>
 
   <section class="tight" aria-labelledby="next-h">
-    <div style="background:#0F4D3A;color:#FFFFFF;border-radius:24px;padding:28px 24px;">
-      <p style="margin:0 0 10px;color:#BFE3CF;font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;">Nākamais solis</p>
-      <h2 id="next-h" style="margin:0 0 16px;color:#FFFFFF;font-size:clamp(1.5rem,4vw,2rem);line-height:1.2;">AI aģenti mārketingam</h2>
-      <p style="margin:0 0 12px;"><span style="display:inline-block;background:#FFE14D;color:#111111;font-weight:700;padding:4px 12px;border-radius:10px;">Īpašā cena 89 € līdz 27. decembrim</span></p>
-      <p style="margin:0 0 6px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Pēc tam cena būs 178 €.</p>
-      <p style="margin:0 0 6px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Kurss sākas 5. janvārī.</p>
-      <p style="margin:0 0 22px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Vietas ierobežotas: maks. 30 dalībnieki.</p>
-      <a href="/ai-agenti-2027/" style="display:inline-block;background:#FFFFFF;color:#111111;font-weight:800;text-decoration:none;border-radius:12px;padding:12px 24px;font-size:.95rem;box-shadow:0 3px 0 #072A20;">Skatīt kursu →</a>
+    <div class="nx">
+      <p class="nx-eye">Nākamais solis</p>
+      <h2 id="next-h">AI aģenti mārketingam</h2>
+      <p class="nx-price">89 €</p>
+      <p class="nx-price-note">Īpašā cena līdz 27. decembrim</p>
+      <p class="nx-after">Pēc tam 178 €</p>
+      <div class="nx-facts">
+        <div class="nx-fact"><b>5. janvāris</b><span>kursa sākums</span></div>
+        <div class="nx-fact"><b>30</b><span>vietas, ne vairāk</span></div>
+        <div class="nx-fact"><b>2 mēneši</b><span>piekļuve ierakstiem</span></div>
+      </div>
+      <a class="nx-btn" href="/ai-agenti-2027/">Skatīt kursu →</a>
     </div>
   </section>
 
