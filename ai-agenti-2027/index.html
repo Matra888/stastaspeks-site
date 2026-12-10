@@ -104,10 +104,9 @@
   .vid-play span { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:76px; height:54px; border-radius:14px; background:#FFE14D; box-shadow:0 3px 0 #111111; }
   .vid-play span::after { content:""; position:absolute; left:30px; top:16px; border-left:16px solid #111111; border-top:11px solid transparent; border-bottom:11px solid transparent; }
   .vid-play:focus-visible { outline:3px solid #FFE14D; outline-offset:-6px; }
-  .gift { margin:40px 0 0; background:#FFFFFF; border:1px solid #111111; border-radius:20px; padding:24px 20px; }
+  .gift { margin:40px 0 0; }
   .gift h2 { margin:0 0 16px; color:#111111; }
-  .gift img { display:block; width:100%; max-width:520px; height:auto; border-radius:16px; border:1px solid #111111; }
-  .gift-p { margin:16px 0 18px; color:#333333; line-height:1.5; }
+  .gift img { display:block; width:100%; max-width:520px; height:auto; border-radius:16px; }
   .gift-btns { display:grid; grid-template-columns:1fr; gap:12px; }
   @media (min-width:640px) { .gift-btns { grid-template-columns:1fr 1fr; } }
   .gift-btns .btn { margin:0; text-align:center; }
@@ -263,7 +262,6 @@
   <section class="gift" id="davana" aria-labelledby="giftTitle">
     <h2 id="giftTitle">Uzdāvini pašizaugsmi</h2>
     <img src="img/davana.webp" alt="AI aģenti mārketingam: dāvanu karte, 89 € no 297 €" loading="lazy" width="1600" height="1200">
-    <p class="gift-p">Personalizēta elektroniska dāvanu karte ar saņēmēja vārdu. Karte tiek nosūtīta uz e-pastu.</p>
     <div class="gift-btns">
       <a class="btn" id="giftFull" data-value="89" data-name="Dāvana" href="https://buy.stripe.com/6oUbJ12qYajX9EZe1ves00c" target="_blank" rel="noopener">Uzdāvināt · 89 €</a>
       <a class="btn" id="giftDep" data-value="44.5" data-name="Dāvana depozīts" href="https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b" target="_blank" rel="noopener">Uzdāvināt · 44,50 €</a>
