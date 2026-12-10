@@ -263,10 +263,8 @@
   <section class="gift" id="davana">
     <img src="img/davana.webp" alt="AI aģenti mārketingam: dāvanu karte, 89 € no 297 €" loading="lazy" width="1600" height="1200">
     <div class="gift-btns">
-      <a class="btn" id="giftFull" data-value="89" data-name="Dāvana" href="https://buy.stripe.com/6oUbJ12qYajX9EZe1ves00c" target="_blank" rel="noopener">1× 89 €</a>
-      <a class="btn" id="giftDep" data-value="44.5" data-name="Dāvana depozīts" href="https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b" target="_blank" rel="noopener">2× 44,50 €</a>
+      <a class="btn" id="giftFull" data-value="89" data-name="Dāvana" href="https://buy.stripe.com/6oUbJ12qYajX9EZe1ves00c" target="_blank" rel="noopener">Pirkt kā dāvanu · 89 €</a>
     </div>
-    <p class="gift-note">*Maksa: pusi decembrī, pusi janvārī.</p>
   </section>
 
   <section class="bonusw" aria-labelledby="bonusTitle">
@@ -460,7 +458,7 @@
   }
   enable(['applyTop', 'applyDep'], DEPOSIT_URL);
   enable(['applyFull'], FULL_URL);
-  document.querySelectorAll('#giftFull, #giftDep').forEach(a => {
+  document.querySelectorAll('#giftFull').forEach(a => {
     a.addEventListener('click', () => {
       if (window.fbq) window.fbq('track', 'InitiateCheckout', { value: Number(a.dataset.value), currency: 'EUR', content_name: a.dataset.name });
     });
