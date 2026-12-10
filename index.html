@@ -41,11 +41,27 @@
   ul.points { margin:0; padding-left:20px; }
   ul.points li { margin:0 0 8px; font-size:1.05rem; }
   .note { font-size:1.02rem; margin:0; }
-  .courses { display:grid; gap:14px; }
-  .card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:22px 24px; text-decoration:none; }
-  .card:hover { border-color:var(--brand); }
-  .card b { display:block; font-size:1.2rem; margin-bottom:4px; }
-  .card span { color:var(--muted); }
+  .courses { display:grid; gap:20px; grid-template-columns:1fr; }
+  @media (min-width:760px) { .courses { grid-template-columns:1fr 1fr; } }
+  .card { display:flex; flex-direction:column; background:#FFFFFF; border:1px solid #E4E4E0; border-radius:20px; overflow:hidden; text-decoration:none; color:#111111; transition:border-color .15s, transform .15s; }
+  .card:hover { border-color:#111111; transform:translateY(-2px); }
+  .cover { position:relative; min-height:200px; padding:22px 24px; display:flex; flex-direction:column; justify-content:space-between; color:#FFFFFF; }
+  .cover-top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+  .cover-label { font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; opacity:.85; }
+  .cover-title { margin:0; font-size:1.6rem; line-height:1.15; font-weight:800; letter-spacing:-.01em; }
+  .cover-tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+  .cover-tag { font-size:.78rem; font-weight:700; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35); border-radius:999px; padding:5px 12px; }
+  .cover-c1 { background:linear-gradient(135deg,#2B6E55,#0F4D3A); }
+  .cover-c2 { background:linear-gradient(135deg,#3A3A42,#1D1D1F); }
+  .cover-c3 { background:linear-gradient(135deg,#1E5C47,#0A3328); }
+  .card-body { padding:20px 24px 24px; display:flex; flex-direction:column; flex:1; }
+  .card-head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .card-head b { font-size:1.1rem; line-height:1.3; }
+  .card-price { font-size:1.25rem; font-weight:800; white-space:nowrap; }
+  .card-desc { margin:8px 0 18px; color:#55555C; line-height:1.5; font-size:.95rem; }
+  .card-btn { margin-top:auto; align-self:flex-start; display:inline-block; border:1.5px solid #111111; border-radius:12px; padding:11px 20px; font-weight:700; font-size:.95rem; color:#111111; }
+  .card:hover .card-btn { background:#111111; color:#FFFFFF; }
+
   .join { text-align:center; margin-top:8px; }
   .join a { display:inline-block; background:#128C4A; color:#FFFFFF; text-decoration:none; font-weight:700; padding:14px 26px; border-radius:999px; }
   footer { max-width:760px; margin:0 auto; padding:0 20px 40px; font-size:.95rem; }
@@ -101,9 +117,42 @@
   <section id="courses" aria-labelledby="courses-h">
     <h2 id="courses-h" data-i18n="courses_h">Courses</h2>
     <div class="courses">
-      <a class="card" href="/7dienu/"><b data-i18n="c1_t">Claude course in Latvian</b><span data-i18n="c1_s">Text, design systems and analytics</span></a>
-      <a class="card" href="/3week/"><b data-i18n="c2_t">3-Week Claude Challenge</b><span data-i18n="c2_s">8 hands-on tasks. Join any time.</span></a>
-      <a class="card" href="/ai-agenti-2027/"><b data-i18n="c3_t">AI agents for marketing (2027)</b><span data-i18n="c3_s">Course starts 5 January. Limited to 30 participants.</span></a>
+      <a class="card" href="/7dienu/">
+        <div class="cover cover-c1">
+          <div class="cover-top"><span class="cover-label" data-i18n="c1_label">Online kurss</span></div>
+          <div><h3 class="cover-title" data-i18n="c1_cover">Claude kurss latviski</h3>
+          <div class="cover-tags"><span class="cover-tag" data-i18n="c1_tag1">7 dienas</span><span class="cover-tag" data-i18n="c1_tag2">Latviski</span></div></div>
+        </div>
+        <div class="card-body">
+          <div class="card-head"><b data-i18n="c1_t">Claude kurss latviski</b><span class="card-price">59 €</span></div>
+          <p class="card-desc" data-i18n="c1_s">Teksti, dizaina sistēma un analītika.</p>
+          <span class="card-btn" data-i18n="card_btn">Skatīt kursu</span>
+        </div>
+      </a>
+      <a class="card" href="/3week/">
+        <div class="cover cover-c2">
+          <div class="cover-top"><span class="cover-label" data-i18n="c2_label">Izaicinājums</span></div>
+          <div><h3 class="cover-title" data-i18n="c2_cover">3-Week Claude Challenge</h3>
+          <div class="cover-tags"><span class="cover-tag" data-i18n="c2_tag1">3 nedēļas</span><span class="cover-tag" data-i18n="c2_tag2">8 uzdevumi</span></div></div>
+        </div>
+        <div class="card-body">
+          <div class="card-head"><b data-i18n="c2_t">3-Week Claude Challenge</b><span class="card-price">39 €</span></div>
+          <p class="card-desc" data-i18n="c2_s">8 praktiski uzdevumi. Pievienoties var jebkurā brīdī.</p>
+          <span class="card-btn" data-i18n="card_btn">Skatīt kursu</span>
+        </div>
+      </a>
+      <a class="card" href="/ai-agenti-2027/">
+        <div class="cover cover-c3">
+          <div class="cover-top"><span class="cover-label" data-i18n="c3_label">Klātienes un online</span></div>
+          <div><h3 class="cover-title" data-i18n="c3_cover">AI aģenti mārketingam</h3>
+          <div class="cover-tags"><span class="cover-tag" data-i18n="c3_tag1">5.–26. janvāris</span><span class="cover-tag" data-i18n="c3_tag2">Max 30 vietas</span></div></div>
+        </div>
+        <div class="card-body">
+          <div class="card-head"><b data-i18n="c3_t">AI aģenti mārketingam (2027)</b><span class="card-price">89 €</span></div>
+          <p class="card-desc" data-i18n="c3_s">Kurss sākas 5. janvārī. Ierobežots līdz 30 dalībniekiem.</p>
+          <span class="card-btn" data-i18n="card_btn">Skatīt kursu</span>
+        </div>
+      </a>
     </div>
   </section>
 
@@ -124,7 +173,7 @@
       gain_h: 'Ko tu iegūsti', gain_1: 'Izveido projektu, ko vari izmantot jau šodien.', gain_2: 'Mācies vietā, kur zinātkāre ir laipni gaidīta un neviens nepaliek malā.',
       for_h: 'Kam tas paredzēts', for_1: 'Uzņēmējiem ar savu pakalpojumu vai produktu', for_2: 'Mārketinga vadītājiem', for_3: 'Satura veidotājiem', for_4: 'E-komercijas speciālistiem',
       founder: 'Stāsta Spēks radīja <strong>Mētra</strong>. Viņa tic, ka mums vienmēr ir potenciāls kļūt radošākiem, zinošākiem un spējīgākiem.',
-      courses_h: 'Kursi', c1_t: 'Claude kurss latviski', c1_s: 'Teksti, dizaina sistēma un analītika', c2_t: '3-Week Claude Challenge', c2_s: '8 praktiski uzdevumi. Pievienoties var jebkurā brīdī.', c3_t: 'AI aģenti mārketingam (2027)', c3_s: 'Kurss sākas 5. janvārī. Ierobežots līdz 30 dalībniekiem.',
+      courses_h: 'Kursi', c1_t: 'Claude kurss latviski', c1_s: 'Teksti, dizaina sistēma un analītika', c2_t: '3-Week Claude Challenge', c2_s: '8 praktiski uzdevumi. Pievienoties var jebkurā brīdī.', c3_t: 'AI aģenti mārketingam (2027)', c3_s: 'Kurss sākas 5. janvārī. Ierobežots līdz 30 dalībniekiem.', c1_label: 'Online kurss', c1_cover: 'Claude kurss latviski', c1_tag1: '7 dienas', c1_tag2: 'Latviski', c2_label: 'Izaicinājums', c2_cover: '3-Week Claude Challenge', c2_tag1: '3 nedēļas', c2_tag2: '8 uzdevumi', c3_label: 'Klātienes un online', c3_cover: 'AI aģenti mārketingam', c3_tag1: '5.–26. janvāris', c3_tag2: 'Max 30 vietas', card_btn: 'Skatīt kursu',
       join_h: 'Pievienojies kopienai', join_btn: 'Pievienoties kopienai', privacy: 'Privātuma politika'
     },
     en: {
@@ -133,7 +182,7 @@
       gain_h: "What's in it for you", gain_1: 'Build a project you can use the same day.', gain_2: 'Learn in a space where curiosity is welcome and nobody is left behind.',
       for_h: "Who it's for", for_1: 'Entrepreneurs with their own service or product', for_2: 'Marketing managers', for_3: 'Content creators', for_4: 'E-commerce specialists',
       founder: 'Stāsta Spēks was created by <strong>Mētra</strong>, who believes we never stop having the potential to become more creative, knowledgeable and capable.',
-      courses_h: 'Courses', c1_t: 'Claude course in Latvian', c1_s: 'Text, design systems and analytics', c2_t: '3-Week Claude Challenge', c2_s: '8 hands-on tasks. Join any time.', c3_t: 'AI agents for marketing (2027)', c3_s: 'Course starts 5 January. Limited to 30 participants.',
+      courses_h: 'Courses', c1_t: 'Claude course in Latvian', c1_s: 'Text, design systems and analytics', c2_t: '3-Week Claude Challenge', c2_s: '8 hands-on tasks. Join any time.', c3_t: 'AI agents for marketing (2027)', c3_s: 'Course starts 5 January. Limited to 30 participants.', c1_label: 'Online course', c1_cover: 'Claude course in Latvian', c1_tag1: '7 days', c1_tag2: 'In Latvian', c2_label: 'Challenge', c2_cover: '3-Week Claude Challenge', c2_tag1: '3 weeks', c2_tag2: '8 tasks', c3_label: 'In person and online', c3_cover: 'AI agents for marketing', c3_tag1: '5–26 January', c3_tag2: 'Max 30 seats', card_btn: 'View course',
       join_h: 'Join our community', join_btn: 'Join our community', privacy: 'Privacy policy'
     }
   };
