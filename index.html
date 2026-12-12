@@ -41,6 +41,11 @@
   ul.points { margin:0; padding-left:20px; }
   ul.points li { margin:0 0 8px; font-size:1.05rem; }
   .note { font-size:1.02rem; margin:0; }
+  .gainsec, .forsec { margin-top:44px; }
+  .infos { display:grid; gap:14px; grid-template-columns:1fr; margin-top:18px; }
+  @media (min-width:760px) { .infos { grid-template-columns:1fr 1fr; } .infos-4 { grid-template-columns:1fr 1fr; } }
+  .info-card { background:#FFFFFF; border:1px solid #E4E4E0; border-radius:20px; padding:22px 24px; border-top:5px solid #0F4D3A; }
+  .info-card h3 { margin:0; font-size:1.1rem; line-height:1.35; color:#111111; font-weight:700; }
   .courses { display:grid; gap:20px; grid-template-columns:1fr; }
   @media (min-width:760px) { .courses { grid-template-columns:1fr 1fr; } }
   .card { display:flex; flex-direction:column; background:#FFFFFF; border:1px solid #E4E4E0; border-radius:20px; overflow:hidden; text-decoration:none; color:#111111; transition:border-color .15s, transform .15s; }
@@ -92,23 +97,7 @@
   <h1>STĀSTA SPĒKS</h1>
   <p class="tagline" data-i18n="tagline">Creative AI online school. Learn by building inspiring content and marketing projects.</p>
 
-  <section aria-labelledby="gain-h">
-    <h2 id="gain-h" data-i18n="gain_h">What's in it for you</h2>
-    <ul class="points">
-      <li data-i18n="gain_1">Build a project you can use the same day.</li>
-      <li data-i18n="gain_2">Learn in a space where curiosity is welcome and nobody is left behind.</li>
-    </ul>
-  </section>
 
-  <section aria-labelledby="for-h">
-    <h2 id="for-h" data-i18n="for_h">Who it's for</h2>
-    <ul class="points">
-      <li data-i18n="for_1">Entrepreneurs with their own service or product</li>
-      <li data-i18n="for_2">Marketing managers</li>
-      <li data-i18n="for_3">Content creators</li>
-      <li data-i18n="for_4">E-commerce specialists</li>
-    </ul>
-  </section>
 
   <section>
     <p class="note" data-i18n="founder">Stāsta Spēks was created by <strong>Mētra</strong>, who believes we never stop having the potential to become more creative, knowledgeable and capable.</p>
@@ -156,6 +145,22 @@
     </div>
   </section>
 
+  <section class="gainsec" aria-labelledby="gain-h">
+    <h2 id="gain-h" data-i18n="gain_h">What's in it for you</h2>
+    <div class="infos">
+      <div class="info-card"><h3 data-i18n="gain_1">Build a project you can use the same day.</h3></div>
+      <div class="info-card"><h3 data-i18n="gain_2">Learn in a space where curiosity is welcome and nobody is left behind.</h3></div>
+    </div>
+  </section>
+  <section class="forsec" aria-labelledby="for-h">
+    <h2 id="for-h" data-i18n="for_h">Who it's for</h2>
+    <div class="infos infos-4">
+      <div class="info-card"><h3 data-i18n="for_1">Entrepreneurs with their own service or product</h3></div>
+      <div class="info-card"><h3 data-i18n="for_2">Marketing managers</h3></div>
+      <div class="info-card"><h3 data-i18n="for_3">Content creators</h3></div>
+      <div class="info-card"><h3 data-i18n="for_4">E-commerce specialists</h3></div>
+    </div>
+  </section>
   <section class="join" aria-labelledby="join-h">
     <h2 id="join-h" data-i18n="join_h">Join our community</h2>
     <a href="https://chat.whatsapp.com/CxlTuUm6WCQ6ZPOVtBMsni" target="_blank" rel="noopener" data-i18n="join_btn">Join our community</a>
