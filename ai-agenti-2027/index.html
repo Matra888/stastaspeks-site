@@ -239,11 +239,10 @@
 
   <div class="price" id="cena">
     <span class="onl">Online</span>
-    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> <span class="nw" id="heroPrice">89 €</span> <span class="off">−70%</span> <span class="fomo">Nenokavē!</span></div>
-    <p class="later" style="margin-top:6px">Īpašā cena līdz 27. decembrim.</p>
+    <div class="now"><s style="font-size:1.1rem;color:var(--muted);font-weight:600">297 €</s> <span class="nw" id="heroPrice">89 €</span> <span class="off">−70%</span> <span class="fomo">Agrā cena</span></div>
+    <p class="later" style="margin-top:6px">Agrā cena: 89 €.</p>
     <p class="later" style="margin:0 0 6px">Nepieciešams Claude Pro plāns (maksa atsevišķi).</p>
     <a class="btn" id="applyTop" data-value="44.5" href="https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b" style="margin:4px 0 14px">Rezervēt vietu · 44,50 €</a>
-    <div class="deadline" data-deadline><p class="dl-t">Beidzas 27. decembrī, plkst. 23.59 (Rīgas laiks)</p><div class="split" data-split></div></div>
   </div>
 
   <div class="btotal kval">
@@ -254,7 +253,7 @@
     <p class="kinv">Tava investīcija savā izglītībā: <span class="nw" id="invPrice">89 €</span></p>
     <div class="kpay">
       <a class="btn" id="applyFull" data-value="89" href="https://buy.stripe.com/6oUbJ12qYajX9EZe1ves00c">Samaksāt 89 €</a>
-      <p class="kdep">Nevari izlemt? Samaksā depozītu 44,50 €, lai paturētu īpašo cenu. Atlikumu 44,50 € samaksā janvārī.</p>
+      <p class="kdep">Nevari izlemt? Samaksā depozītu 44,50 €, lai paturētu īpašo cenu. Atlikumu 44,50 € samaksā februārī.</p>
       <a class="btn" id="applyDep" data-value="44.5" href="https://buy.stripe.com/5kQaEX8Pm1NreZj6z3es00b">Rezervēt ar depozītu · 44,50 €</a>
     </div>
   </div>
@@ -331,9 +330,9 @@
   <section class="orgw" aria-labelledby="orgTitle">
     <h2 id="orgTitle">Kursa organizācija</h2>
     <div class="orgg">
-      <div class="ot"><span class="ol">Kurss</span><p>5.–26. janvāris. Ieraksti 2 mēnešus.</p></div>
+      <div class="ot"><span class="ol">Kurss</span><p>5.–26. februāris. Ieraksti 2 mēnešus.</p></div>
       <div class="ot"><span class="ol">Nodarbības</span><p>Katru otrdienu video ar uzdevumu.</p></div>
-      <div class="ot"><span class="ol">Tiešsaistes zvani</span><p>15. un 22. janvārī. Ja nevari, ieraksts.</p></div>
+      <div class="ot"><span class="ol">Tiešsaistes zvani</span><p>12. un 19. februārī. Ja nevari, ieraksts.</p></div>
       <div class="ot"><span class="ol">Kopiena</span><p>Kopīga WhatsApp grupa.</p></div>
     </div>
   </section>
@@ -467,12 +466,6 @@
       if (window.fbq) window.fbq('track', 'InitiateCheckout', { value: Number(a.dataset.value), currency: 'EUR', content_name: 'AI aģenti mārketingam 2027' });
     });
   });
-  if (Date.now() >= DEADLINE) {
-    ['applyTop', 'applyFull', 'applyDep'].forEach(id => { const a = document.getElementById(id); a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = 'Cena no 28. decembra: 178 €'; });
-    document.getElementById('heroPrice').textContent = '178 €';
-    document.getElementById('invPrice').textContent = '178 €';
-    document.querySelectorAll('.later').forEach(el => { if (/Īpašā cena|Rezervē īpašo cenu/.test(el.textContent)) el.hidden = true; });
-  }
 </script>
 <script src="/consent.js" defer></script>
 </body>
